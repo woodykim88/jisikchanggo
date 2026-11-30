@@ -1,0 +1,23 @@
+[
+ {"name": "근로·자녀장려금 기한 후 신청 12/1 마감", "roots": ["근로장려금", "자녀장려금"], "timeliness": 3, "action": 3, "format": "calendar", "penalty": 0.2},
+ {"name": "주담대 5년 고정 끝·대출 이자 계산", "roots": ["대출계산기", "대출이자", "이자계산기", "금리계산기", "대출금리", "주택담보대출", "주담대"], "timeliness": 3, "action": 3, "format": "calculator", "penalty": 0.5},
+ {"name": "수능 성적 통지·정시 원서접수", "roots": ["수능", "정시"], "exclude": ["기숙학원", "컨설팅"], "timeliness": 3, "action": 2, "format": "calendar", "penalty": 0},
+ {"name": "국가장학금 1학기 신청", "roots": ["국가장학금"], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0},
+ {"name": "종부세 12/15 납부", "roots": ["종부세", "종합부동산세"], "timeliness": 3, "action": 2, "format": "calculator", "penalty": 0.3},
+ {"name": "연차수당·연차 계산 (연말 연차 소진)", "roots": ["연차"], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0},
+ {"name": "퇴직금 계산 (연말 이직 증가)", "roots": ["퇴직금"], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.2},
+ {"name": "실업급여 조건·계산 (연말 퇴사)", "roots": ["실업급여"], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.2},
+ {"name": "잠자는 카드포인트 → 지역사랑상품권", "roots": ["카드포인트"], "timeliness": 2, "action": 2, "format": "", "penalty": 0},
+ {"name": "전기차 세액공제·보조금", "roots": ["전기차보조금", "전기차세액공제", "전기차"], "exclude": ["BYD", "GV", "벤츠"], "timeliness": 2, "action": 1, "format": "", "penalty": 0},
+ {"name": "수도 동파 방지", "roots": ["동파", "해빙"], "timeliness": 2, "action": 3, "format": "", "penalty": 0},
+ {"name": "독감·대상포진 접종", "roots": ["독감", "대상포진"], "timeliness": 2, "action": 2, "format": "", "penalty": 0.3},
+ {"name": "건강검진 12/31 마감", "roots": ["건강검진"], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.3},
+ {"name": "크리스마스", "roots": ["크리스마스"], "timeliness": 1, "action": 1, "format": "", "penalty": 0},
+ {"name": "동지 팥죽", "roots": ["동지", "동짓날", "팥죽"], "timeliness": 1, "action": 1, "format": "", "penalty": 0},
+ {"name": "겨울 축제 일정", "roots": ["겨울축제", "빙어축제", "산천어축제"], "timeliness": 1, "action": 2, "format": "calendar", "penalty": 0},
+ {"name": "연봉·월급 실수령액", "roots": ["연봉계산기", "월급계산기", "급여계산기"], "timeliness": 1, "action": 2, "format": "calculator", "penalty": 0.5},
+ {"name": "시급·주휴수당 계산", "roots": ["시급", "주휴수당"], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0.5},
+ {"name": "챗GPT 요금제·AI 구독료", "roots": ["챗GPT요금제"], "timeliness": 1, "action": 2, "format": "calculator", "penalty": 0},
+ {"name": "연말정산", "roots": ["연말정산"], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.5},
+ {"name": "12월 분양·청약", "roots": ["청약"], "timeliness": 2, "action": 2, "format": "calendar", "penalty": 0.2}
+]
