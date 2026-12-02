@@ -1,0 +1,18 @@
+[
+{"name": "종부세 12/15 납부·계산 (잠실 48평 1524만원)", "roots": ["종부세", "종합부동산세"], "exclude": [], "timeliness": 3, "action": 3, "format": "calculator", "penalty": 0.3},
+{"name": "실업급여 조건·계산 (연말 퇴사)", "roots": ["실업급여"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.2},
+{"name": "연말정산 미리보기·간소화 자료 회사 직접 제공", "roots": ["연말정산"], "exclude": [], "timeliness": 3, "action": 3, "format": "calculator", "penalty": 0.5},
+{"name": "겨울 전력피크·전기히터 전기세", "roots": ["전기히터", "온풍기", "전기난로", "히터", "난로", "전기요금", "전기세"], "exclude": ["신일", "대성", "경동"], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.3},
+{"name": "카드·캐피탈 사잇돌대출·신용대출 금리", "roots": ["사잇돌", "신용대출", "대출금리", "대환대출", "비상금대출", "소액대출"], "exclude": [], "timeliness": 2, "action": 2, "format": "calculator", "penalty": 0.5},
+{"name": "수능 성적 통지 12/11·정시 원서접수", "roots": ["수능", "정시"], "exclude": ["컨설팅", "기숙"], "timeliness": 3, "action": 2, "format": "calendar", "penalty": 0.5},
+{"name": "국가장학금 1학기 신청", "roots": ["국가장학금"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0},
+{"name": "에너지바우처 12/31 마감", "roots": ["에너지바우처", "난방비지원", "난방바우처"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.5},
+{"name": "건강검진 12/31 마감·독감 접종", "roots": ["건강검진", "독감예방접종", "대상포진"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.3},
+{"name": "연봉 실수령액", "roots": ["연봉실수령액", "월급계산기", "연봉계산기"], "exclude": [], "timeliness": 1, "action": 2, "format": "calculator", "penalty": 0.2},
+{"name": "김장 재료·절임배추", "roots": ["절임배추", "김장", "새우젓", "깍두기"], "exclude": [], "timeliness": 2, "action": 2, "format": "", "penalty": 0},
+{"name": "수도 동파 방지", "roots": ["동파", "해빙"], "exclude": [], "timeliness": 2, "action": 3, "format": "", "penalty": 0.2},
+{"name": "초미세먼지 기준 강화", "roots": ["초미세먼지", "미세먼지"], "exclude": [], "timeliness": 1, "action": 1, "format": "", "penalty": 0},
+{"name": "크리스마스·송년회", "roots": ["크리스마스", "송년회", "망년회"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0},
+{"name": "청년도약계좌", "roots": ["청년도약계좌"], "exclude": [], "timeliness": 1, "action": 2, "format": "", "penalty": 0},
+{"name": "겨울방학·겨울축제", "roots": ["겨울축제", "빙어", "산천어"], "exclude": [], "timeliness": 1, "action": 1, "format": "", "penalty": 0}
+]
