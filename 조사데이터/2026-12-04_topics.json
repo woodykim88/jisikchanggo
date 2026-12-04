@@ -1,0 +1,18 @@
+[
+{"name": "실업급여 조건·금액 계산 (연말 퇴사)", "roots": ["실업급여"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.2},
+{"name": "기준금리 인상기 예금·적금 이자 계산", "roots": ["예금이자", "적금이자", "적금계산기", "예금금리", "정기예금", "저축은행예금", "저축은행적금", "파킹통장", "예금계산기"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0},
+{"name": "종부세 고지서 10배·12/15 납부", "roots": ["종부세", "종합부동산세"], "exclude": [], "timeliness": 3, "action": 3, "format": "calculator", "penalty": 0.6},
+{"name": "건강검진 12/31 마감·독감 유행", "roots": ["건강검진", "독감", "대상포진"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.3},
+{"name": "국가장학금 1학기 신청", "roots": ["국가장학금"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0},
+{"name": "2027 달력·공휴일", "roots": ["2027달력", "2027공휴일", "신정연휴"], "exclude": [], "timeliness": 2, "action": 2, "format": "calendar", "penalty": 0.4},
+{"name": "IRP·연금저축 12/31 납입 세액공제", "roots": ["IRP", "퇴직연금", "연금저축"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.4},
+{"name": "연말정산 미리보기·간소화", "roots": ["연말정산"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.5},
+{"name": "연차 소진·연차수당", "roots": ["연차수당", "연차계산기", "연차발생기준", "연차개수"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.4},
+{"name": "2027 전기차 보조금 43만 대 확대", "roots": ["전기차보조금", "전기차충전", "레이EV"], "exclude": [], "timeliness": 2, "action": 2, "format": "", "penalty": 0},
+{"name": "크리스마스·선물", "roots": ["크리스마스"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0},
+{"name": "동지 12/22 팥죽", "roots": ["동지", "동짓날", "팥죽"], "exclude": [], "timeliness": 1, "action": 1, "format": "", "penalty": 0},
+{"name": "노로바이러스·독감 유행", "roots": ["노로바이러스", "독감유행", "독감증상"], "exclude": [], "timeliness": 2, "action": 2, "format": "", "penalty": 0},
+{"name": "수도 동파 방지", "roots": ["동파", "해빙"], "exclude": [], "timeliness": 2, "action": 3, "format": "", "penalty": 0.4},
+{"name": "통상임금 (서울버스 209시간)", "roots": ["통상임금"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0},
+{"name": "청년 재무상담 253곳 확대", "roots": ["청년재무상담"], "exclude": [], "timeliness": 2, "action": 2, "format": "", "penalty": 0}
+]

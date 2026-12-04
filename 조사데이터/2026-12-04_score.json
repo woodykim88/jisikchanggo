@@ -1,0 +1,624 @@
+[
+ {
+  "name": "기준금리 인상기 예금·적금 이자 계산",
+  "score": 89.2,
+  "demand": 952940,
+  "bid": 16530,
+  "longtail": 16,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "저축은행예금",
+    "requests": 152700,
+    "bid": 1320
+   },
+   {
+    "keyword": "적금계산기",
+    "requests": 146300,
+    "bid": 310
+   },
+   {
+    "keyword": "예금이자계산기",
+    "requests": 121900,
+    "bid": 1210
+   },
+   {
+    "keyword": "예금금리",
+    "requests": 118100,
+    "bid": 2870
+   },
+   {
+    "keyword": "파킹통장",
+    "requests": 105900,
+    "bid": 0
+   },
+   {
+    "keyword": "정기예금금리",
+    "requests": 100900,
+    "bid": 16530
+   },
+   {
+    "keyword": "저축은행적금",
+    "requests": 35200,
+    "bid": 0
+   },
+   {
+    "keyword": "파킹통장추천",
+    "requests": 29530,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "건강검진 12/31 마감·독감 유행",
+  "score": 88.6,
+  "demand": 697590,
+  "bid": 76880,
+  "longtail": 17,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "건강검진",
+    "requests": 108400,
+    "bid": 11490
+   },
+   {
+    "keyword": "대상포진",
+    "requests": 103200,
+    "bid": 76880
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 97500,
+    "bid": 3520
+   },
+   {
+    "keyword": "독감",
+    "requests": 78000,
+    "bid": 4340
+   },
+   {
+    "keyword": "국가건강검진",
+    "requests": 76800,
+    "bid": 0
+   },
+   {
+    "keyword": "대상포진증상",
+    "requests": 73790,
+    "bid": 0
+   },
+   {
+    "keyword": "직장인건강검진",
+    "requests": 25460,
+    "bid": 0
+   },
+   {
+    "keyword": "독감주사",
+    "requests": 24910,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "실업급여 조건·금액 계산 (연말 퇴사)",
+  "score": 84.4,
+  "demand": 535150,
+  "bid": 3420,
+  "longtail": 19,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "실업급여조건",
+    "requests": 127700,
+    "bid": 230
+   },
+   {
+    "keyword": "실업급여계산기",
+    "requests": 103900,
+    "bid": 2000
+   },
+   {
+    "keyword": "실업급여",
+    "requests": 100400,
+    "bid": 3290
+   },
+   {
+    "keyword": "실업급여신청",
+    "requests": 76600,
+    "bid": 3420
+   },
+   {
+    "keyword": "실업급여신청방법",
+    "requests": 40900,
+    "bid": 3100
+   },
+   {
+    "keyword": "실업급여금액",
+    "requests": 36840,
+    "bid": 70
+   },
+   {
+    "keyword": "고용보험실업급여",
+    "requests": 18660,
+    "bid": 0
+   },
+   {
+    "keyword": "실업급여신청기간",
+    "requests": 6260,
+    "bid": 90
+   }
+  ]
+ },
+ {
+  "name": "종부세 고지서 10배·12/15 납부",
+  "score": 82.5,
+  "demand": 220020,
+  "bid": 9540,
+  "longtail": 5,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "종부세",
+    "requests": 105300,
+    "bid": 1940
+   },
+   {
+    "keyword": "종부세기준",
+    "requests": 50350,
+    "bid": 9540
+   },
+   {
+    "keyword": "종합부동산세",
+    "requests": 45100,
+    "bid": 1180
+   },
+   {
+    "keyword": "종부세계산기",
+    "requests": 15000,
+    "bid": 0
+   },
+   {
+    "keyword": "종합부동산세계산기",
+    "requests": 4270,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "IRP·연금저축 12/31 납입 세액공제",
+  "score": 80.5,
+  "demand": 244620,
+  "bid": 6980,
+  "longtail": 14,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "퇴직연금",
+    "requests": 34000,
+    "bid": 0
+   },
+   {
+    "keyword": "IRP계좌",
+    "requests": 32870,
+    "bid": 0
+   },
+   {
+    "keyword": "연금저축",
+    "requests": 30180,
+    "bid": 0
+   },
+   {
+    "keyword": "퇴직연금DC형",
+    "requests": 28590,
+    "bid": 0
+   },
+   {
+    "keyword": "연금저축펀드",
+    "requests": 18020,
+    "bid": 0
+   },
+   {
+    "keyword": "IRP",
+    "requests": 17600,
+    "bid": 0
+   },
+   {
+    "keyword": "IRP퇴직연금",
+    "requests": 16820,
+    "bid": 0
+   },
+   {
+    "keyword": "IRP계좌개설",
+    "requests": 13510,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "연말정산 미리보기·간소화",
+  "score": 78.2,
+  "demand": 163860,
+  "bid": 8980,
+  "longtail": 11,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연말정산",
+    "requests": 83000,
+    "bid": 8980
+   },
+   {
+    "keyword": "연말정산기간",
+    "requests": 24240,
+    "bid": 2100
+   },
+   {
+    "keyword": "연말정산소득공제",
+    "requests": 13260,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산계산기",
+    "requests": 8520,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산환급금조회",
+    "requests": 7930,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산준비",
+    "requests": 7530,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화",
+    "requests": 5970,
+    "bid": 400
+   },
+   {
+    "keyword": "연말정산환급금",
+    "requests": 3110,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "연차 소진·연차수당",
+  "score": 73.0,
+  "demand": 107730,
+  "bid": 1320,
+  "longtail": 5,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연차계산기",
+    "requests": 38700,
+    "bid": 0
+   },
+   {
+    "keyword": "연차발생기준",
+    "requests": 28990,
+    "bid": 0
+   },
+   {
+    "keyword": "연차수당계산기",
+    "requests": 18790,
+    "bid": 790
+   },
+   {
+    "keyword": "연차개수",
+    "requests": 12070,
+    "bid": 0
+   },
+   {
+    "keyword": "연차수당",
+    "requests": 9180,
+    "bid": 1320
+   }
+  ]
+ },
+ {
+  "name": "국가장학금 1학기 신청",
+  "score": 72.0,
+  "demand": 225400,
+  "bid": 70,
+  "longtail": 1,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "국가장학금",
+    "requests": 225400,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "2027 달력·공휴일",
+  "score": 69.6,
+  "demand": 100030,
+  "bid": 16650,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027달력",
+    "requests": 94800,
+    "bid": 16650
+   },
+   {
+    "keyword": "2027공휴일",
+    "requests": 5040,
+    "bid": 310
+   },
+   {
+    "keyword": "신정연휴",
+    "requests": 190,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "수도 동파 방지",
+  "score": 66.2,
+  "demand": 20640,
+  "bid": 12480,
+  "longtail": 6,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "동파방지열선",
+    "requests": 8860,
+    "bid": 11460
+   },
+   {
+    "keyword": "해빙",
+    "requests": 2600,
+    "bid": 4080
+   },
+   {
+    "keyword": "동파",
+    "requests": 2290,
+    "bid": 12480
+   },
+   {
+    "keyword": "수도동파방지",
+    "requests": 1990,
+    "bid": 12090
+   },
+   {
+    "keyword": "스팀해빙기",
+    "requests": 1880,
+    "bid": 0
+   },
+   {
+    "keyword": "해빙기",
+    "requests": 1680,
+    "bid": 0
+   },
+   {
+    "keyword": "보일러동파",
+    "requests": 560,
+    "bid": 0
+   },
+   {
+    "keyword": "수도동파",
+    "requests": 430,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "2027 전기차 보조금 43만 대 확대",
+  "score": 64.9,
+  "demand": 121350,
+  "bid": 5850,
+  "longtail": 4,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "레이EV",
+    "requests": 38220,
+    "bid": 5560
+   },
+   {
+    "keyword": "전기차보조금",
+    "requests": 36240,
+    "bid": 4360
+   },
+   {
+    "keyword": "전기차충전소",
+    "requests": 36050,
+    "bid": 5850
+   },
+   {
+    "keyword": "전기차충전요금",
+    "requests": 10840,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "크리스마스·선물",
+  "score": 64.5,
+  "demand": 556020,
+  "bid": 6220,
+  "longtail": 14,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "크리스마스",
+    "requests": 155500,
+    "bid": 1020
+   },
+   {
+    "keyword": "크리스마스장식",
+    "requests": 75200,
+    "bid": 1950
+   },
+   {
+    "keyword": "크리스마스리스",
+    "requests": 58500,
+    "bid": 820
+   },
+   {
+    "keyword": "크리스마스선물",
+    "requests": 56000,
+    "bid": 6220
+   },
+   {
+    "keyword": "크리스마스공연",
+    "requests": 26780,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스오르골",
+    "requests": 26320,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스소품",
+    "requests": 24710,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스트리장식",
+    "requests": 23500,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "노로바이러스·독감 유행",
+  "score": 61.8,
+  "demand": 103800,
+  "bid": 1720,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "노로바이러스",
+    "requests": 88300,
+    "bid": 360
+   },
+   {
+    "keyword": "독감유행",
+    "requests": 15500,
+    "bid": 1720
+   }
+  ]
+ },
+ {
+  "name": "청년 재무상담 253곳 확대",
+  "score": 54.0,
+  "demand": 3950,
+  "bid": 780,
+  "longtail": 1,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "청년재무상담",
+    "requests": 3950,
+    "bid": 780
+   }
+  ]
+ },
+ {
+  "name": "동지 12/22 팥죽",
+  "score": 50.4,
+  "demand": 170675,
+  "bid": 1180,
+  "longtail": 7,
+  "timeliness": 1,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "동지",
+    "requests": 128100,
+    "bid": 230
+   },
+   {
+    "keyword": "동짓날",
+    "requests": 15020,
+    "bid": 120
+   },
+   {
+    "keyword": "팥죽",
+    "requests": 14130,
+    "bid": 1180
+   },
+   {
+    "keyword": "단팥죽",
+    "requests": 3920,
+    "bid": 910
+   },
+   {
+    "keyword": "동지팥죽",
+    "requests": 3540,
+    "bid": 820
+   },
+   {
+    "keyword": "팥죽맛집",
+    "requests": 3520,
+    "bid": 0
+   },
+   {
+    "keyword": "본죽팥죽",
+    "requests": 1740,
+    "bid": 0
+   },
+   {
+    "keyword": "팥죽끓이는법",
+    "requests": 430,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "통상임금 (서울버스 209시간)",
+  "score": 50.3,
+  "demand": 9570,
+  "bid": 1710,
+  "longtail": 1,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "통상임금",
+    "requests": 9570,
+    "bid": 1710
+   }
+  ]
+ }
+]
