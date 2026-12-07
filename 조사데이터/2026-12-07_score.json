@@ -1,0 +1,681 @@
+[
+ {
+  "name": "정시 원서접수 일정",
+  "score": 88.2,
+  "demand": 112690,
+  "bid": 13420,
+  "longtail": 18,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "정시원서접수",
+    "requests": 31930,
+    "bid": 9190
+   },
+   {
+    "keyword": "정시원서접수기간",
+    "requests": 15980,
+    "bid": 9160
+   },
+   {
+    "keyword": "정시",
+    "requests": 9370,
+    "bid": 13420
+   },
+   {
+    "keyword": "정시합격예측",
+    "requests": 8150,
+    "bid": 0
+   },
+   {
+    "keyword": "정시4등급대학",
+    "requests": 7130,
+    "bid": 11130
+   },
+   {
+    "keyword": "전문대정시",
+    "requests": 6930,
+    "bid": 0
+   },
+   {
+    "keyword": "정시3등급대학",
+    "requests": 6750,
+    "bid": 6880
+   },
+   {
+    "keyword": "정시가나다군",
+    "requests": 4590,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "건강검진 마감·독감·노로바이러스",
+  "score": 87.0,
+  "demand": 727740,
+  "bid": 78380,
+  "longtail": 12,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "건강검진",
+    "requests": 106900,
+    "bid": 11490
+   },
+   {
+    "keyword": "대상포진",
+    "requests": 103000,
+    "bid": 78380
+   },
+   {
+    "keyword": "노로바이러스",
+    "requests": 97300,
+    "bid": 340
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 84900,
+    "bid": 3630
+   },
+   {
+    "keyword": "독감",
+    "requests": 79500,
+    "bid": 3590
+   },
+   {
+    "keyword": "국가건강검진",
+    "requests": 76300,
+    "bid": 0
+   },
+   {
+    "keyword": "대상포진증상",
+    "requests": 73240,
+    "bid": 0
+   },
+   {
+    "keyword": "국가건강검진예약",
+    "requests": 25100,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "연말 퇴사 퇴직금 계산",
+  "score": 83.4,
+  "demand": 354670,
+  "bid": 13880,
+  "longtail": 5,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "퇴직금계산기",
+    "requests": 260000,
+    "bid": 1030
+   },
+   {
+    "keyword": "퇴직금지급기준",
+    "requests": 32250,
+    "bid": 2820
+   },
+   {
+    "keyword": "퇴직금계산",
+    "requests": 31700,
+    "bid": 2580
+   },
+   {
+    "keyword": "퇴직금",
+    "requests": 19690,
+    "bid": 13880
+   },
+   {
+    "keyword": "퇴직금중간정산",
+    "requests": 11030,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "2027 최저시급 월급·시급 계산 (1/1 적용)",
+  "score": 80.1,
+  "demand": 584780,
+  "bid": 7050,
+  "longtail": 5,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "최저시급",
+    "requests": 274600,
+    "bid": 500
+   },
+   {
+    "keyword": "시급계산기",
+    "requests": 146300,
+    "bid": 3650
+   },
+   {
+    "keyword": "월급계산기",
+    "requests": 97600,
+    "bid": 7050
+   },
+   {
+    "keyword": "최저임금",
+    "requests": 54300,
+    "bid": 430
+   },
+   {
+    "keyword": "2027최저임금",
+    "requests": 11980,
+    "bid": 120
+   }
+  ]
+ },
+ {
+  "name": "연말정산 미리보기",
+  "score": 76.7,
+  "demand": 154280,
+  "bid": 11050,
+  "longtail": 6,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연말정산",
+    "requests": 88500,
+    "bid": 11050
+   },
+   {
+    "keyword": "연말정산기간",
+    "requests": 27280,
+    "bid": 1720
+   },
+   {
+    "keyword": "연말정산소득공제",
+    "requests": 13650,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산계산기",
+    "requests": 8740,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산환급금조회",
+    "requests": 8570,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산준비",
+    "requests": 7540,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "연봉 실수령액·4대보험 공제",
+  "score": 75.8,
+  "demand": 538690,
+  "bid": 2430,
+  "longtail": 9,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연봉계산기",
+    "requests": 310400,
+    "bid": 210
+   },
+   {
+    "keyword": "4대보험계산기",
+    "requests": 77300,
+    "bid": 380
+   },
+   {
+    "keyword": "연봉실수령액",
+    "requests": 64600,
+    "bid": 160
+   },
+   {
+    "keyword": "4대보험",
+    "requests": 62200,
+    "bid": 2430
+   },
+   {
+    "keyword": "연봉5000실수령액",
+    "requests": 8900,
+    "bid": 70
+   },
+   {
+    "keyword": "연봉4000실수령액",
+    "requests": 8090,
+    "bid": 70
+   },
+   {
+    "keyword": "4대보험가입",
+    "requests": 2170,
+    "bid": 0
+   },
+   {
+    "keyword": "4대보험계산",
+    "requests": 2130,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "2027 달력·공휴일",
+  "score": 70.7,
+  "demand": 98480,
+  "bid": 17260,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027달력",
+    "requests": 93400,
+    "bid": 17260
+   },
+   {
+    "keyword": "2027공휴일",
+    "requests": 5080,
+    "bid": 250
+   }
+  ]
+ },
+ {
+  "name": "자동차세 1월 연납",
+  "score": 65.6,
+  "demand": 15860,
+  "bid": 1440,
+  "longtail": 1,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "자동차세",
+    "requests": 15850,
+    "bid": 1440
+   },
+   {
+    "keyword": "자동차세연납",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "주휴수당·주52시간",
+  "score": 63.8,
+  "demand": 123930,
+  "bid": 10040,
+  "longtail": 3,
+  "timeliness": 1,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "주휴수당계산기",
+    "requests": 64000,
+    "bid": 630
+   },
+   {
+    "keyword": "주휴수당",
+    "requests": 57140,
+    "bid": 2140
+   },
+   {
+    "keyword": "주52시간",
+    "requests": 2490,
+    "bid": 10040
+   },
+   {
+    "keyword": "주52시간초과",
+    "requests": 300,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "크리스마스 선물·장식",
+  "score": 62.6,
+  "demand": 357240,
+  "bid": 6120,
+  "longtail": 11,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "크리스마스장식",
+    "requests": 77600,
+    "bid": 2170
+   },
+   {
+    "keyword": "크리스마스선물",
+    "requests": 67100,
+    "bid": 6120
+   },
+   {
+    "keyword": "크리스마스리스",
+    "requests": 62000,
+    "bid": 920
+   },
+   {
+    "keyword": "크리스마스공연",
+    "requests": 29200,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스소품",
+    "requests": 25480,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스트리장식",
+    "requests": 24710,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스오너먼트",
+    "requests": 22770,
+    "bid": 0
+   },
+   {
+    "keyword": "크리스마스선물추천",
+    "requests": 18240,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "송년회·망년회",
+  "score": 61.0,
+  "demand": 142540,
+  "bid": 30900,
+  "longtail": 3,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "파티룸",
+    "requests": 63400,
+    "bid": 0
+   },
+   {
+    "keyword": "송년회",
+    "requests": 47700,
+    "bid": 30900
+   },
+   {
+    "keyword": "망년회",
+    "requests": 31440,
+    "bid": 3390
+   }
+  ]
+ },
+ {
+  "name": "CU 빵 판매중단·식중독균",
+  "score": 60.7,
+  "demand": 4050,
+  "bid": 760,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "연세우유빵",
+    "requests": 3230,
+    "bid": 390
+   },
+   {
+    "keyword": "생크림빵",
+    "requests": 810,
+    "bid": 760
+   },
+   {
+    "keyword": "초코에몽생크림빵",
+    "requests": 10,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "건강보험료 조회·4대보험",
+  "score": 60.2,
+  "demand": 419720,
+  "bid": 15930,
+  "longtail": 7,
+  "timeliness": 1,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "국민연금",
+    "requests": 277900,
+    "bid": 4170
+   },
+   {
+    "keyword": "고용보험",
+    "requests": 76600,
+    "bid": 430
+   },
+   {
+    "keyword": "건강보험료",
+    "requests": 28430,
+    "bid": 13150
+   },
+   {
+    "keyword": "건강보험료조회",
+    "requests": 18610,
+    "bid": 15930
+   },
+   {
+    "keyword": "건강보험료인상",
+    "requests": 9270,
+    "bid": 5710
+   },
+   {
+    "keyword": "건강보험료계산",
+    "requests": 7390,
+    "bid": 0
+   },
+   {
+    "keyword": "건강보험료계산기",
+    "requests": 1520,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "전세 보증금·임대차 신고",
+  "score": 59.8,
+  "demand": 82720,
+  "bid": 26680,
+  "longtail": 15,
+  "timeliness": 1,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "임대차계약신고",
+    "requests": 13660,
+    "bid": 4000
+   },
+   {
+    "keyword": "임대차계약서",
+    "requests": 11160,
+    "bid": 9850
+   },
+   {
+    "keyword": "주택임대차보호법",
+    "requests": 9160,
+    "bid": 15930
+   },
+   {
+    "keyword": "주택임대차신고",
+    "requests": 7720,
+    "bid": 13640
+   },
+   {
+    "keyword": "임차권등기명령",
+    "requests": 7520,
+    "bid": 20120
+   },
+   {
+    "keyword": "전세계약갱신청구권",
+    "requests": 6340,
+    "bid": 20840
+   },
+   {
+    "keyword": "상가임대차보호법",
+    "requests": 5730,
+    "bid": 0
+   },
+   {
+    "keyword": "전세보증금",
+    "requests": 3800,
+    "bid": 26680
+   }
+  ]
+ },
+ {
+  "name": "애플워치 SE3·시리즈12 비교",
+  "score": 51.5,
+  "demand": 121615,
+  "bid": 5760,
+  "longtail": 4,
+  "timeliness": 1,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "애플워치",
+    "requests": 104500,
+    "bid": 5760
+   },
+   {
+    "keyword": "애플워치울트라",
+    "requests": 6470,
+    "bid": 1950
+   },
+   {
+    "keyword": "애플워치울트라2",
+    "requests": 3380,
+    "bid": 720
+   },
+   {
+    "keyword": "애플워치가격",
+    "requests": 1800,
+    "bid": 1720
+   },
+   {
+    "keyword": "애플워치나이키",
+    "requests": 910,
+    "bid": 980
+   },
+   {
+    "keyword": "애플워치셀룰러개통",
+    "requests": 870,
+    "bid": 1030
+   },
+   {
+    "keyword": "애플워치SE244MM",
+    "requests": 740,
+    "bid": 870
+   },
+   {
+    "keyword": "애플워치추천",
+    "requests": 620,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "산업은행 해킹 개인정보 유출",
+  "score": 50.6,
+  "demand": 950,
+  "bid": 240,
+  "longtail": 0,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "산업은행해킹",
+    "requests": 940,
+    "bid": 240
+   },
+   {
+    "keyword": "개인정보유출조회",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "동지 12/22 팥죽",
+  "score": 48.3,
+  "demand": 183470,
+  "bid": 1020,
+  "longtail": 7,
+  "timeliness": 1,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "동지",
+    "requests": 137300,
+    "bid": 260
+   },
+   {
+    "keyword": "동짓날",
+    "requests": 15670,
+    "bid": 110
+   },
+   {
+    "keyword": "팥죽",
+    "requests": 15650,
+    "bid": 1020
+   },
+   {
+    "keyword": "단팥죽",
+    "requests": 4150,
+    "bid": 0
+   },
+   {
+    "keyword": "동지팥죽",
+    "requests": 4130,
+    "bid": 0
+   },
+   {
+    "keyword": "팥죽맛집",
+    "requests": 4070,
+    "bid": 0
+   },
+   {
+    "keyword": "본죽팥죽",
+    "requests": 1960,
+    "bid": 0
+   },
+   {
+    "keyword": "팥죽끓이는법",
+    "requests": 540,
+    "bid": 0
+   }
+  ]
+ }
+]

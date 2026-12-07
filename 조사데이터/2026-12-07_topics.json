@@ -1,0 +1,19 @@
+[
+{"name": "연말 퇴사 퇴직금 계산", "roots": ["퇴직금"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0},
+{"name": "2027 최저시급 월급·시급 계산 (1/1 적용)", "roots": ["최저시급", "최저임금", "시급계산기", "월급계산기"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.3},
+{"name": "연봉 실수령액·4대보험 공제", "roots": ["연봉실수령액", "연봉4000", "연봉5000", "연봉계산기", "4대보험"], "exclude": [], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0},
+{"name": "정시 원서접수 일정", "roots": ["정시"], "exclude": ["정시컨설팅"], "timeliness": 3, "action": 3, "format": "calendar", "penalty": 0.4},
+{"name": "2027 달력·공휴일", "roots": ["2027달력", "2027공휴일"], "exclude": [], "timeliness": 2, "action": 2, "format": "calendar", "penalty": 0.3},
+{"name": "연말정산 미리보기", "roots": ["연말정산"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.5},
+{"name": "건강검진 마감·독감·노로바이러스", "roots": ["건강검진", "독감", "노로바이러스", "대상포진"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.3},
+{"name": "자동차세 1월 연납", "roots": ["자동차세"], "exclude": [], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0},
+{"name": "건강보험료 조회·4대보험", "roots": ["건강보험료", "고용보험", "국민연금"], "exclude": ["연금보험"], "timeliness": 1, "action": 2, "format": "", "penalty": 0.3},
+{"name": "크리스마스 선물·장식", "roots": ["크리스마스"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0},
+{"name": "송년회·망년회", "roots": ["송년회", "망년회", "파티룸"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0},
+{"name": "동지 12/22 팥죽", "roots": ["동지", "동짓날", "팥죽"], "exclude": [], "timeliness": 1, "action": 1, "format": "", "penalty": 0.2},
+{"name": "CU 빵 판매중단·식중독균", "roots": ["연세우유빵", "생크림빵"], "exclude": [], "timeliness": 3, "action": 2, "format": "", "penalty": 0},
+{"name": "애플워치 SE3·시리즈12 비교", "roots": ["애플워치"], "exclude": [], "timeliness": 1, "action": 1, "format": "", "penalty": 0},
+{"name": "전세 보증금·임대차 신고", "roots": ["임대차", "전세계약", "임차권등기", "전세보증금"], "exclude": [], "timeliness": 1, "action": 2, "format": "", "penalty": 0.4},
+{"name": "산업은행 해킹 개인정보 유출", "roots": ["산업은행해킹", "개인정보유출"], "exclude": [], "timeliness": 3, "action": 2, "format": "", "penalty": 0.5},
+{"name": "주휴수당·주52시간", "roots": ["주휴수당", "주52시간"], "exclude": [], "timeliness": 1, "action": 2, "format": "calculator", "penalty": 0.3}
+]
