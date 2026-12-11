@@ -1,0 +1,23 @@
+[
+{"name": "환율·엔화 환전 (미 금리인상·겨울 일본여행)", "roots": ["환율계산기", "엔화환율", "환전", "일본환율", "달러환율", "미국환율"], "exclude": ["주가", "증시", "나스닥"], "timeliness": 2, "action": 2, "format": "calculator", "penalty": 0},
+{"name": "대출이자 계산 (미 금리인상)", "roots": ["대출계산기", "대출이자계산기", "대출금리계산기", "신용대출", "LTV계산기"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.3},
+{"name": "시급·월급 계산 (2027 최저임금 1/1 적용)", "roots": ["시급계산기", "월급계산기", "최저임금", "주휴수당"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.2},
+{"name": "예금·적금 이자 계산", "roots": ["적금계산기", "예금이자계산기", "저축은행예금", "예금금리", "정기예금"], "exclude": [], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0.4},
+{"name": "2027 달력·공휴일", "roots": ["2027달력", "2027공휴일", "신정"], "exclude": [], "timeliness": 2, "action": 2, "format": "calendar", "penalty": 0.3},
+{"name": "건강검진 12/31 마감·독감·노로바이러스", "roots": ["건강검진", "독감", "노로바이러스", "대상포진"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.4},
+{"name": "국가장학금 1학기 신청", "roots": ["국가장학금"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar", "penalty": 0.2},
+{"name": "정시 원서접수 일정", "roots": ["정시원서접수", "정시", "수능디데이"], "exclude": ["정시컨설팅"], "timeliness": 3, "action": 3, "format": "calendar", "penalty": 0.4},
+{"name": "실업급여 신청 방법", "roots": ["실업급여"], "exclude": [], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0.3},
+{"name": "연말정산 미리보기", "roots": ["연말정산"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.5},
+{"name": "동지 12/22 팥죽", "roots": ["동지", "동짓날", "팥죽", "팥효능"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0.2},
+{"name": "크리스마스 선물·장식·공연", "roots": ["크리스마스"], "exclude": [], "timeliness": 2, "action": 1, "format": "", "penalty": 0.2},
+{"name": "수도 동파 방지", "roots": ["동파", "수도동파", "동파방지열선", "해빙"], "exclude": [], "timeliness": 2, "action": 3, "format": "", "penalty": 0},
+{"name": "치매 증상·예방 (급상승)", "roots": ["치매"], "exclude": [], "timeliness": 1, "action": 2, "format": "", "penalty": 0},
+{"name": "연차수당 계산", "roots": ["연차수당", "연차계산기", "연차발생기준"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.4},
+{"name": "퇴직금 계산", "roots": ["퇴직금"], "exclude": [], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0.5},
+{"name": "자동차세 1월 연납", "roots": ["자동차세"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0},
+{"name": "IRP·연금저축 12/31 납입 세액공제", "roots": ["IRP", "연금저축", "퇴직연금"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.3},
+{"name": "희귀질환 의료비 지원 확대", "roots": ["희귀질환"], "exclude": [], "timeliness": 2, "action": 2, "format": "", "penalty": 0},
+{"name": "해돋이·연말 여행", "roots": ["해돋이", "12월축제", "크루즈여행"], "exclude": [], "timeliness": 1, "action": 1, "format": "", "penalty": 0},
+{"name": "4대보험·노무 (2027 요율)", "roots": ["4대보험"], "exclude": [], "timeliness": 1, "action": 2, "format": "calculator", "penalty": 0.3}
+]
