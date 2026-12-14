@@ -1,0 +1,745 @@
+[
+ {
+  "name": "건강검진 12/31 마감·독감",
+  "score": 86.1,
+  "demand": 922910,
+  "bid": 78320,
+  "longtail": 11,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "독감증상",
+    "requests": 221800,
+    "bid": 2270
+   },
+   {
+    "keyword": "노로바이러스",
+    "requests": 116100,
+    "bid": 320
+   },
+   {
+    "keyword": "건강검진",
+    "requests": 113800,
+    "bid": 11790
+   },
+   {
+    "keyword": "대상포진",
+    "requests": 102900,
+    "bid": 78320
+   },
+   {
+    "keyword": "독감",
+    "requests": 84300,
+    "bid": 3640
+   },
+   {
+    "keyword": "국가건강검진",
+    "requests": 83500,
+    "bid": 4920
+   },
+   {
+    "keyword": "대상포진증상",
+    "requests": 73190,
+    "bid": 0
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 65700,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "주휴수당 계산 (2027 최저임금 1/1 적용)",
+  "score": 81.4,
+  "demand": 417500,
+  "bid": 8150,
+  "longtail": 7,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "시급계산기",
+    "requests": 146800,
+    "bid": 2850
+   },
+   {
+    "keyword": "월급계산기",
+    "requests": 99100,
+    "bid": 8150
+   },
+   {
+    "keyword": "주휴수당계산기",
+    "requests": 65100,
+    "bid": 670
+   },
+   {
+    "keyword": "주휴수당",
+    "requests": 60060,
+    "bid": 2030
+   },
+   {
+    "keyword": "주휴수당조건",
+    "requests": 35970,
+    "bid": 0
+   },
+   {
+    "keyword": "주휴수당계산법",
+    "requests": 7270,
+    "bid": 0
+   },
+   {
+    "keyword": "주휴수당계산",
+    "requests": 3200,
+    "bid": 970
+   }
+  ]
+ },
+ {
+  "name": "연말정산 미리보기",
+  "score": 78.9,
+  "demand": 216670,
+  "bid": 10230,
+  "longtail": 11,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연말정산",
+    "requests": 116000,
+    "bid": 10230
+   },
+   {
+    "keyword": "연말정산기간",
+    "requests": 39400,
+    "bid": 1140
+   },
+   {
+    "keyword": "연말정산소득공제",
+    "requests": 15580,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산환급금조회",
+    "requests": 11320,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산계산기",
+    "requests": 9650,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화",
+    "requests": 8990,
+    "bid": 840
+   },
+   {
+    "keyword": "연말정산환급금",
+    "requests": 3140,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산모의계산",
+    "requests": 2140,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "엔화 환율·환전 (100엔 700원대 전망 기사)",
+  "score": 78.0,
+  "demand": 10979700,
+  "bid": 2560,
+  "longtail": 5,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "엔화환율",
+    "requests": 5112000,
+    "bid": 2560
+   },
+   {
+    "keyword": "엔화",
+    "requests": 3167200,
+    "bid": 290
+   },
+   {
+    "keyword": "환율계산기",
+    "requests": 1325100,
+    "bid": 190
+   },
+   {
+    "keyword": "일본환율",
+    "requests": 1301700,
+    "bid": 2530
+   },
+   {
+    "keyword": "일본엔화",
+    "requests": 73700,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "청년미래적금·청년도약계좌",
+  "score": 76.8,
+  "demand": 271340,
+  "bid": 760,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "청년미래적금",
+    "requests": 230700,
+    "bid": 380
+   },
+   {
+    "keyword": "청년도약계좌",
+    "requests": 40640,
+    "bid": 760
+   }
+  ]
+ },
+ {
+  "name": "국가장학금 1학기 신청",
+  "score": 75.7,
+  "demand": 293360,
+  "bid": 1170,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "국가장학금",
+    "requests": 266700,
+    "bid": 70
+   },
+   {
+    "keyword": "국가장학금신청기간",
+    "requests": 26660,
+    "bid": 1170
+   }
+  ]
+ },
+ {
+  "name": "실업급여 신청 순서",
+  "score": 73.2,
+  "demand": 463170,
+  "bid": 5340,
+  "longtail": 7,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "실업급여조건",
+    "requests": 127000,
+    "bid": 240
+   },
+   {
+    "keyword": "실업급여계산기",
+    "requests": 102800,
+    "bid": 1760
+   },
+   {
+    "keyword": "실업급여",
+    "requests": 97900,
+    "bid": 1350
+   },
+   {
+    "keyword": "실업급여신청",
+    "requests": 73600,
+    "bid": 5340
+   },
+   {
+    "keyword": "실업급여신청방법",
+    "requests": 40000,
+    "bid": 0
+   },
+   {
+    "keyword": "고용보험실업급여",
+    "requests": 18880,
+    "bid": 0
+   },
+   {
+    "keyword": "고용보험실업급여조건",
+    "requests": 2860,
+    "bid": 0
+   },
+   {
+    "keyword": "고용보험실업급여신청방법",
+    "requests": 120,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "2027 달력·공휴일·설날",
+  "score": 72.0,
+  "demand": 171610,
+  "bid": 16710,
+  "longtail": 3,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027달력",
+    "requests": 99800,
+    "bid": 16710
+   },
+   {
+    "keyword": "2027설날",
+    "requests": 66200,
+    "bid": 410
+   },
+   {
+    "keyword": "2027공휴일",
+    "requests": 5610,
+    "bid": 250
+   }
+  ]
+ },
+ {
+  "name": "보험 상품설명서 개편·내 보험 조회",
+  "score": 71.0,
+  "demand": 189260,
+  "bid": 48230,
+  "longtail": 29,
+  "timeliness": 1,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "내보험조회",
+    "requests": 31310,
+    "bid": 45690
+   },
+   {
+    "keyword": "AIG손해보험",
+    "requests": 25930,
+    "bid": 5280
+   },
+   {
+    "keyword": "보험",
+    "requests": 20690,
+    "bid": 48230
+   },
+   {
+    "keyword": "현대해상실비보험",
+    "requests": 10130,
+    "bid": 8000
+   },
+   {
+    "keyword": "보험금청구",
+    "requests": 8180,
+    "bid": 22000
+   },
+   {
+    "keyword": "의료보험",
+    "requests": 7560,
+    "bid": 0
+   },
+   {
+    "keyword": "생명보험",
+    "requests": 6650,
+    "bid": 0
+   },
+   {
+    "keyword": "보험가입내역조회",
+    "requests": 6540,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "근로장려금 하반기 지급",
+  "score": 70.6,
+  "demand": 179270,
+  "bid": 710,
+  "longtail": 6,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "근로장려금",
+    "requests": 144600,
+    "bid": 70
+   },
+   {
+    "keyword": "근로장려금대상",
+    "requests": 15660,
+    "bid": 70
+   },
+   {
+    "keyword": "근로장려금신청방법",
+    "requests": 7540,
+    "bid": 170
+   },
+   {
+    "keyword": "근로장려금조건",
+    "requests": 2040,
+    "bid": 180
+   },
+   {
+    "keyword": "홈텍스근로장려금",
+    "requests": 1970,
+    "bid": 70
+   },
+   {
+    "keyword": "홈택스근로장려금신청",
+    "requests": 1050,
+    "bid": 710
+   },
+   {
+    "keyword": "국세청홈텍스근로장려금",
+    "requests": 970,
+    "bid": 70
+   },
+   {
+    "keyword": "근로장려금계산기",
+    "requests": 710,
+    "bid": 190
+   }
+  ]
+ },
+ {
+  "name": "수도 동파 방지",
+  "score": 69.1,
+  "demand": 29230,
+  "bid": 11720,
+  "longtail": 7,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "한파",
+    "requests": 10100,
+    "bid": 80
+   },
+   {
+    "keyword": "동파방지열선",
+    "requests": 8010,
+    "bid": 10690
+   },
+   {
+    "keyword": "해빙",
+    "requests": 2590,
+    "bid": 3920
+   },
+   {
+    "keyword": "동파",
+    "requests": 2190,
+    "bid": 11720
+   },
+   {
+    "keyword": "수도동파방지",
+    "requests": 1830,
+    "bid": 10730
+   },
+   {
+    "keyword": "스팀해빙기",
+    "requests": 1650,
+    "bid": 0
+   },
+   {
+    "keyword": "해빙기",
+    "requests": 1540,
+    "bid": 0
+   },
+   {
+    "keyword": "보일러동파",
+    "requests": 530,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "기름값 최고가격 인하 (휘발유 1,724원)",
+  "score": 68.6,
+  "demand": 184520,
+  "bid": 860,
+  "longtail": 3,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "오피넷",
+    "requests": 139600,
+    "bid": 90
+   },
+   {
+    "keyword": "휘발유가격",
+    "requests": 41700,
+    "bid": 780
+   },
+   {
+    "keyword": "주유소가격",
+    "requests": 3220,
+    "bid": 860
+   }
+  ]
+ },
+ {
+  "name": "크리스마스·송년회",
+  "score": 67.6,
+  "demand": 832200,
+  "bid": 30340,
+  "longtail": 19,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "크리스마스",
+    "requests": 206500,
+    "bid": 1400
+   },
+   {
+    "keyword": "크리스마스선물",
+    "requests": 105800,
+    "bid": 5530
+   },
+   {
+    "keyword": "크리스마스장식",
+    "requests": 80100,
+    "bid": 2310
+   },
+   {
+    "keyword": "크리스마스리스",
+    "requests": 67100,
+    "bid": 940
+   },
+   {
+    "keyword": "송년회",
+    "requests": 62400,
+    "bid": 30340
+   },
+   {
+    "keyword": "망년회",
+    "requests": 38320,
+    "bid": 2140
+   },
+   {
+    "keyword": "크리스마스공연",
+    "requests": 35200,
+    "bid": 2640
+   },
+   {
+    "keyword": "크리스마스오르골",
+    "requests": 33260,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "신용점수 올리기 (공공임대 임대료 가점)",
+  "score": 65.2,
+  "demand": 71290,
+  "bid": 8380,
+  "longtail": 6,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "신용점수",
+    "requests": 19720,
+    "bid": 8380
+   },
+   {
+    "keyword": "올크레딧",
+    "requests": 17520,
+    "bid": 1070
+   },
+   {
+    "keyword": "신용점수조회",
+    "requests": 16110,
+    "bid": 7300
+   },
+   {
+    "keyword": "KCB신용점수",
+    "requests": 11380,
+    "bid": 110
+   },
+   {
+    "keyword": "내신용점수조회",
+    "requests": 4030,
+    "bid": 0
+   },
+   {
+    "keyword": "신용점수올리기",
+    "requests": 2530,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "현금영수증 의무발행 확대 (하숙비·놀이방 1/1)",
+  "score": 61.3,
+  "demand": 25650,
+  "bid": 5870,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "현금영수증",
+    "requests": 19650,
+    "bid": 5060
+   },
+   {
+    "keyword": "현금영수증발급",
+    "requests": 5680,
+    "bid": 0
+   },
+   {
+    "keyword": "현금영수증의무발행",
+    "requests": 320,
+    "bid": 5870
+   }
+  ]
+ },
+ {
+  "name": "동지 12/22 팥죽",
+  "score": 60.6,
+  "demand": 260790,
+  "bid": 14970,
+  "longtail": 8,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "동지",
+    "requests": 184600,
+    "bid": 14070
+   },
+   {
+    "keyword": "팥죽",
+    "requests": 19860,
+    "bid": 14970
+   },
+   {
+    "keyword": "동짓날",
+    "requests": 19830,
+    "bid": 12440
+   },
+   {
+    "keyword": "팥효능",
+    "requests": 15280,
+    "bid": 470
+   },
+   {
+    "keyword": "동지팥죽",
+    "requests": 7640,
+    "bid": 0
+   },
+   {
+    "keyword": "팥죽맛집",
+    "requests": 5210,
+    "bid": 0
+   },
+   {
+    "keyword": "단팥죽",
+    "requests": 4500,
+    "bid": 0
+   },
+   {
+    "keyword": "본죽팥죽",
+    "requests": 2750,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "신생아특례대출·출산가구 혜택",
+  "score": 51.5,
+  "demand": 93200,
+  "bid": 930,
+  "longtail": 1,
+  "timeliness": 1,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "신생아특례대출",
+    "requests": 93200,
+    "bid": 930
+   }
+  ]
+ },
+ {
+  "name": "자동차세 1월 연납",
+  "score": 50.0,
+  "demand": 10,
+  "bid": 70,
+  "longtail": 0,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "자동차세연납",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "겨울 축제·해돋이 여행",
+  "score": 49.6,
+  "demand": 136860,
+  "bid": 1180,
+  "longtail": 6,
+  "timeliness": 1,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "12월축제",
+    "requests": 44700,
+    "bid": 820
+   },
+   {
+    "keyword": "국내겨울여행지",
+    "requests": 35010,
+    "bid": 1090
+   },
+   {
+    "keyword": "해돋이명소",
+    "requests": 18030,
+    "bid": 0
+   },
+   {
+    "keyword": "빙어축제",
+    "requests": 14910,
+    "bid": 490
+   },
+   {
+    "keyword": "겨울축제",
+    "requests": 14670,
+    "bid": 1180
+   },
+   {
+    "keyword": "해돋이",
+    "requests": 9540,
+    "bid": 740
+   }
+  ]
+ }
+]

@@ -1,0 +1,255 @@
+[
+{
+"name": "주휴수당 계산 (2027 최저임금 1/1 적용)",
+"roots": [
+"주휴수당",
+"시급계산기",
+"월급계산기"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "calculator",
+"penalty": 0.2
+},
+{
+"name": "실업급여 신청 순서",
+"roots": [
+"실업급여"
+],
+"exclude": [],
+"timeliness": 1,
+"action": 3,
+"format": "calculator",
+"penalty": 0.3
+},
+{
+"name": "기름값 최고가격 인하 (휘발유 1,724원)",
+"roots": [
+"오피넷",
+"휘발유가격",
+"주유소가격",
+"휘발유",
+"경유가격"
+],
+"exclude": [
+"국제유가"
+],
+"timeliness": 3,
+"action": 2,
+"format": "",
+"penalty": 0
+},
+{
+"name": "현금영수증 의무발행 확대 (하숙비·놀이방 1/1)",
+"roots": [
+"현금영수증"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 2,
+"format": "",
+"penalty": 0
+},
+{
+"name": "엔화 환율·환전 (100엔 700원대 전망 기사)",
+"roots": [
+"엔화환율",
+"엔화",
+"환율계산기",
+"일본환율"
+],
+"exclude": [
+"주가",
+"증시",
+"나스닥"
+],
+"timeliness": 2,
+"action": 2,
+"format": "calculator",
+"penalty": 0.2
+},
+{
+"name": "청년미래적금·청년도약계좌",
+"roots": [
+"청년미래적금",
+"청년도약계좌"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "calculator",
+"penalty": 0
+},
+{
+"name": "근로장려금 하반기 지급",
+"roots": [
+"근로장려금"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 2,
+"format": "calendar",
+"penalty": 0
+},
+{
+"name": "자동차세 1월 연납",
+"roots": [
+"자동차세"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "calculator",
+"penalty": 0.3
+},
+{
+"name": "연말정산 미리보기",
+"roots": [
+"연말정산"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "calculator",
+"penalty": 0.5
+},
+{
+"name": "건강검진 12/31 마감·독감",
+"roots": [
+"건강검진",
+"독감증상",
+"독감",
+"노로바이러스",
+"대상포진"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "calendar",
+"penalty": 0.4
+},
+{
+"name": "국가장학금 1학기 신청",
+"roots": [
+"국가장학금"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "calendar",
+"penalty": 0.2
+},
+{
+"name": "2027 달력·공휴일·설날",
+"roots": [
+"2027달력",
+"2027공휴일",
+"2027설날"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 2,
+"format": "calendar",
+"penalty": 0.3
+},
+{
+"name": "동지 12/22 팥죽",
+"roots": [
+"동지",
+"동짓날",
+"팥죽",
+"팥효능"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 1,
+"format": "",
+"penalty": 0.2
+},
+{
+"name": "크리스마스·송년회",
+"roots": [
+"크리스마스",
+"송년회",
+"망년회"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 1,
+"format": "",
+"penalty": 0.2
+},
+{
+"name": "신생아특례대출·출산가구 혜택",
+"roots": [
+"신생아특례대출"
+],
+"exclude": [],
+"timeliness": 1,
+"action": 2,
+"format": "",
+"penalty": 0.2
+},
+{
+"name": "신용점수 올리기 (공공임대 임대료 가점)",
+"roots": [
+"신용점수",
+"올크레딧",
+"KCB신용점수"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 2,
+"format": "",
+"penalty": 0
+},
+{
+"name": "수도 동파 방지",
+"roots": [
+"동파",
+"동파방지열선",
+"수도동파방지",
+"해빙",
+"한파"
+],
+"exclude": [],
+"timeliness": 2,
+"action": 3,
+"format": "",
+"penalty": 0.2
+},
+{
+"name": "보험 상품설명서 개편·내 보험 조회",
+"roots": [
+"내보험조회",
+"보험"
+],
+"exclude": [
+"건강보험",
+"4대보험",
+"고용보험",
+"사대보험",
+"실업급여"
+],
+"timeliness": 1,
+"action": 2,
+"format": "",
+"penalty": 0
+},
+{
+"name": "겨울 축제·해돋이 여행",
+"roots": [
+"겨울축제",
+"빙어축제",
+"국내겨울여행지",
+"12월축제",
+"해돋이"
+],
+"exclude": [],
+"timeliness": 1,
+"action": 1,
+"format": "",
+"penalty": 0
+}
+]
