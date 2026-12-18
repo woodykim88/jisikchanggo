@@ -1,0 +1,22 @@
+[
+ {"name": "건강검진 12/31 마감·독감", "roots": ["건강검진", "독감", "노로바이러스", "대상포진"], "exclude": ["보험"], "timeliness": 3, "action": 3, "format": "calendar", "penalty": 0.3},
+ {"name": "정시 원서접수 (12월 말)", "roots": ["정시원서", "정시"], "exclude": ["정시컨설팅"], "timeliness": 3, "action": 3, "format": "calendar", "penalty": 0.2},
+ {"name": "크리스마스 연휴 12/25~27", "roots": ["크리스마스", "파티룸"], "exclude": [], "timeliness": 3, "action": 1, "format": ""},
+ {"name": "동지 팥죽 12/22", "roots": ["동지", "동짓날", "팥죽"], "exclude": [], "timeliness": 3, "action": 1, "format": ""},
+ {"name": "새해 해돋이 일출시간", "roots": ["일출시간", "해돋이", "일출"], "exclude": [], "timeliness": 3, "action": 2, "format": "calendar"},
+ {"name": "2027 4대보험 요율로 월급 공제액 계산", "roots": ["4대보험", "사대보험", "고용보험"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.2},
+ {"name": "예적금 금리 인상·적금 이자 계산", "roots": ["적금계산기", "예금금리", "적금금리", "예금이자"], "exclude": ["대출"], "timeliness": 2, "action": 2, "format": "calculator"},
+ {"name": "주택연금 (수도권 집 임대·지방 이주해도 수령)", "roots": ["주택연금"], "exclude": [], "timeliness": 2, "action": 2, "format": ""},
+ {"name": "육아휴직급여", "roots": ["육아휴직"], "exclude": [], "timeliness": 1, "action": 2, "format": "calculator"},
+ {"name": "국가장학금 1학기 신청", "roots": ["국가장학금"], "exclude": [], "timeliness": 2, "action": 3, "format": "calendar"},
+ {"name": "2027 달력·공휴일·신정", "roots": ["2027달력", "2027공휴일", "신정"], "exclude": [], "timeliness": 2, "action": 2, "format": "calendar", "penalty": 0.3},
+ {"name": "실업급여 신청·금액 (반복)", "roots": ["실업급여"], "exclude": [], "timeliness": 1, "action": 3, "format": "calculator", "penalty": 0.2},
+ {"name": "엔화 환율 (일본은행 금리 인상)", "roots": ["엔화", "일본환율", "환율계산기"], "exclude": [], "timeliness": 2, "action": 2, "format": "calculator", "penalty": 0.4},
+ {"name": "연말정산 기간 (반복)", "roots": ["연말정산"], "exclude": [], "timeliness": 2, "action": 2, "format": "calculator", "penalty": 0.6},
+ {"name": "월세 세액공제 (12/16 반복)", "roots": ["월세세액공제"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.4},
+ {"name": "비만도·비만약 (위고비 후속 허가)", "roots": ["비만도계산기", "위고비", "비만"], "exclude": [], "timeliness": 1, "action": 1, "format": ""},
+ {"name": "수도 동파 방지", "roots": ["동파", "해빙"], "exclude": [], "timeliness": 2, "action": 3, "format": "", "penalty": 0.2},
+ {"name": "부모급여", "roots": ["부모급여"], "exclude": [], "timeliness": 1, "action": 2, "format": ""},
+ {"name": "자동차세 1월 연납", "roots": ["자동차세"], "exclude": [], "timeliness": 2, "action": 3, "format": "calculator", "penalty": 0.3},
+ {"name": "소비자물가 품목 개편 (마라탕·AI구독료)", "roots": ["소비자물가"], "exclude": [], "timeliness": 2, "action": 0, "format": ""}
+]
