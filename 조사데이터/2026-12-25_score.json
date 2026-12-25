@@ -1,0 +1,881 @@
+[
+ {
+  "name": "건강검진 12/31 마감·노로바이러스 (반복)",
+  "score": 89.7,
+  "demand": 746890,
+  "bid": 76140,
+  "longtail": 12,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "노로바이러스",
+    "requests": 129600,
+    "bid": 320
+   },
+   {
+    "keyword": "건강검진",
+    "requests": 126400,
+    "bid": 11910
+   },
+   {
+    "keyword": "대상포진",
+    "requests": 104000,
+    "bid": 76140
+   },
+   {
+    "keyword": "국가건강검진",
+    "requests": 99400,
+    "bid": 4810
+   },
+   {
+    "keyword": "독감",
+    "requests": 83000,
+    "bid": 3490
+   },
+   {
+    "keyword": "대상포진증상",
+    "requests": 72780,
+    "bid": 0
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 47600,
+    "bid": 0
+   },
+   {
+    "keyword": "국가건강검진예약",
+    "requests": 32970,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "한파 난방기기 (전기히터·온풍기)",
+  "score": 89.5,
+  "demand": 612590,
+  "bid": 12320,
+  "longtail": 38,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "전기히터",
+    "requests": 84200,
+    "bid": 12320
+   },
+   {
+    "keyword": "온풍기",
+    "requests": 72600,
+    "bid": 5450
+   },
+   {
+    "keyword": "욕실온풍기",
+    "requests": 55350,
+    "bid": 2810
+   },
+   {
+    "keyword": "가정용온풍기",
+    "requests": 36980,
+    "bid": 1570
+   },
+   {
+    "keyword": "전기난로",
+    "requests": 29720,
+    "bid": 7500
+   },
+   {
+    "keyword": "오방난로",
+    "requests": 25190,
+    "bid": 1500
+   },
+   {
+    "keyword": "히터",
+    "requests": 25160,
+    "bid": 6280
+   },
+   {
+    "keyword": "발난로",
+    "requests": 18220,
+    "bid": 1600
+   }
+  ]
+ },
+ {
+  "name": "연말정산 기간·간소화 일정",
+  "score": 88.0,
+  "demand": 347210,
+  "bid": 9590,
+  "longtail": 13,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "연말정산",
+    "requests": 183900,
+    "bid": 9590
+   },
+   {
+    "keyword": "연말정산기간",
+    "requests": 68800,
+    "bid": 1300
+   },
+   {
+    "keyword": "연말정산소득공제",
+    "requests": 19610,
+    "bid": 6330
+   },
+   {
+    "keyword": "연말정산환급금조회",
+    "requests": 17860,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화",
+    "requests": 16320,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산계산기",
+    "requests": 13130,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화서비스",
+    "requests": 10320,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산하는법",
+    "requests": 3250,
+    "bid": 2330
+   }
+  ]
+ },
+ {
+  "name": "정시 원서접수 (반복)",
+  "score": 86.6,
+  "demand": 152170,
+  "bid": 15100,
+  "longtail": 17,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "정시원서접수",
+    "requests": 63130,
+    "bid": 9130
+   },
+   {
+    "keyword": "정시원서접수기간",
+    "requests": 33700,
+    "bid": 7810
+   },
+   {
+    "keyword": "정시",
+    "requests": 12150,
+    "bid": 15100
+   },
+   {
+    "keyword": "정시일정",
+    "requests": 9740,
+    "bid": 5920
+   },
+   {
+    "keyword": "정시가나다군",
+    "requests": 7510,
+    "bid": 4030
+   },
+   {
+    "keyword": "정시5등급대학",
+    "requests": 3380,
+    "bid": 0
+   },
+   {
+    "keyword": "정시모집기간",
+    "requests": 3300,
+    "bid": 0
+   },
+   {
+    "keyword": "정시4등급대학",
+    "requests": 3200,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "2027 최저시급 10,700원 (1/1 적용)",
+  "score": 86.5,
+  "demand": 656490,
+  "bid": 7730,
+  "longtail": 6,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "최저시급",
+    "requests": 311400,
+    "bid": 470
+   },
+   {
+    "keyword": "시급계산기",
+    "requests": 152600,
+    "bid": 3160
+   },
+   {
+    "keyword": "월급계산기",
+    "requests": 105800,
+    "bid": 7730
+   },
+   {
+    "keyword": "최저임금",
+    "requests": 60200,
+    "bid": 350
+   },
+   {
+    "keyword": "2027최저임금",
+    "requests": 18920,
+    "bid": 120
+   },
+   {
+    "keyword": "알바시급계산기",
+    "requests": 7570,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "이자·배당 2천만 원과 건강보험료",
+  "score": 84.6,
+  "demand": 151580,
+  "bid": 15250,
+  "longtail": 13,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "건강보험료",
+    "requests": 35900,
+    "bid": 12390
+   },
+   {
+    "keyword": "건강보험료조회",
+    "requests": 19330,
+    "bid": 15250
+   },
+   {
+    "keyword": "종합소득세세율",
+    "requests": 17500,
+    "bid": 2240
+   },
+   {
+    "keyword": "건강보험료인상",
+    "requests": 15700,
+    "bid": 5720
+   },
+   {
+    "keyword": "금융소득종합과세",
+    "requests": 11220,
+    "bid": 1590
+   },
+   {
+    "keyword": "종합소득세중간예납",
+    "requests": 10020,
+    "bid": 0
+   },
+   {
+    "keyword": "종합소득세신고",
+    "requests": 9220,
+    "bid": 0
+   },
+   {
+    "keyword": "건강보험료계산",
+    "requests": 7420,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "뇌졸중·심근경색 전조증상 (성탄 한파)",
+  "score": 83.4,
+  "demand": 279320,
+  "bid": 18260,
+  "longtail": 9,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "혈압정상수치",
+    "requests": 76050,
+    "bid": 1050
+   },
+   {
+    "keyword": "뇌경색",
+    "requests": 40610,
+    "bid": 18260
+   },
+   {
+    "keyword": "뇌졸중",
+    "requests": 36550,
+    "bid": 0
+   },
+   {
+    "keyword": "협심증",
+    "requests": 31940,
+    "bid": 0
+   },
+   {
+    "keyword": "심근경색",
+    "requests": 23850,
+    "bid": 4030
+   },
+   {
+    "keyword": "심근경색증상",
+    "requests": 20070,
+    "bid": 0
+   },
+   {
+    "keyword": "심근경색전조증상",
+    "requests": 18870,
+    "bid": 0
+   },
+   {
+    "keyword": "뇌경색전조증상",
+    "requests": 17700,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "수도·보일러 동파 예방",
+  "score": 81.8,
+  "demand": 100590,
+  "bid": 12160,
+  "longtail": 21,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "대성셀틱보일러",
+    "requests": 19530,
+    "bid": 3440
+   },
+   {
+    "keyword": "경동나비엔보일러",
+    "requests": 18080,
+    "bid": 12160
+   },
+   {
+    "keyword": "도시가스보일러",
+    "requests": 8670,
+    "bid": 0
+   },
+   {
+    "keyword": "동파방지열선",
+    "requests": 6990,
+    "bid": 10920
+   },
+   {
+    "keyword": "보일러교체비용",
+    "requests": 6300,
+    "bid": 0
+   },
+   {
+    "keyword": "전기보일러",
+    "requests": 5120,
+    "bid": 0
+   },
+   {
+    "keyword": "기름보일러",
+    "requests": 4180,
+    "bid": 0
+   },
+   {
+    "keyword": "보일러교체",
+    "requests": 4140,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "크리스마스 케이크·선물",
+  "score": 79.2,
+  "demand": 2102340,
+  "bid": 7250,
+  "longtail": 50,
+  "timeliness": 3,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "투썸케이크",
+    "requests": 226900,
+    "bid": 1690
+   },
+   {
+    "keyword": "크리스마스선물",
+    "requests": 226500,
+    "bid": 4760
+   },
+   {
+    "keyword": "파리바게트케이크",
+    "requests": 157900,
+    "bid": 2610
+   },
+   {
+    "keyword": "뚜레쥬르케이크",
+    "requests": 139500,
+    "bid": 1660
+   },
+   {
+    "keyword": "크리스마스케이크",
+    "requests": 103700,
+    "bid": 760
+   },
+   {
+    "keyword": "투썸플레이스케이크",
+    "requests": 81900,
+    "bid": 2310
+   },
+   {
+    "keyword": "크리스마스장식",
+    "requests": 74200,
+    "bid": 2370
+   },
+   {
+    "keyword": "크리스마스카드",
+    "requests": 67100,
+    "bid": 3130
+   }
+  ]
+ },
+ {
+  "name": "2027 달력 (반복)",
+  "score": 77.5,
+  "demand": 477200,
+  "bid": 13460,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027년달력",
+    "requests": 477200,
+    "bid": 13460
+   }
+  ]
+ },
+ {
+  "name": "동상·저체온증 (한파)",
+  "score": 74.6,
+  "demand": 17710,
+  "bid": 6960,
+  "longtail": 3,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "한파",
+    "requests": 10450,
+    "bid": 80
+   },
+   {
+    "keyword": "동상",
+    "requests": 4800,
+    "bid": 6960
+   },
+   {
+    "keyword": "저체온증",
+    "requests": 2460,
+    "bid": 200
+   }
+  ]
+ },
+ {
+  "name": "새해 인사말·연하장",
+  "score": 73.7,
+  "demand": 75070,
+  "bid": 19450,
+  "longtail": 7,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "연하장",
+    "requests": 18880,
+    "bid": 19450
+   },
+   {
+    "keyword": "연말인사말",
+    "requests": 14790,
+    "bid": 340
+   },
+   {
+    "keyword": "송년회인사말",
+    "requests": 13620,
+    "bid": 3280
+   },
+   {
+    "keyword": "연말인사",
+    "requests": 9570,
+    "bid": 0
+   },
+   {
+    "keyword": "새해인사말",
+    "requests": 8730,
+    "bid": 0
+   },
+   {
+    "keyword": "새해인사",
+    "requests": 4860,
+    "bid": 0
+   },
+   {
+    "keyword": "연말인사문구",
+    "requests": 4620,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "육아휴직급여 기간별 금액",
+  "score": 73.1,
+  "demand": 185630,
+  "bid": 3520,
+  "longtail": 5,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "육아휴직급여",
+    "requests": 86800,
+    "bid": 1440
+   },
+   {
+    "keyword": "육아휴직",
+    "requests": 37400,
+    "bid": 590
+   },
+   {
+    "keyword": "부모급여",
+    "requests": 25520,
+    "bid": 3520
+   },
+   {
+    "keyword": "육아휴직기간",
+    "requests": 23180,
+    "bid": 70
+   },
+   {
+    "keyword": "출산휴가급여",
+    "requests": 12080,
+    "bid": 1440
+   },
+   {
+    "keyword": "육아휴직급여계산기",
+    "requests": 650,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "국가장학금 1/7 마감 (반복)",
+  "score": 72.8,
+  "demand": 249200,
+  "bid": 70,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "국가장학금",
+    "requests": 249200,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "월세 세액공제 (반복)",
+  "score": 72.3,
+  "demand": 97680,
+  "bid": 2430,
+  "longtail": 3,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "청년월세지원",
+    "requests": 60400,
+    "bid": 260
+   },
+   {
+    "keyword": "월세세액공제",
+    "requests": 26610,
+    "bid": 2430
+   },
+   {
+    "keyword": "월세보증금대출",
+    "requests": 10670,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "해돋이 명소",
+  "score": 69.0,
+  "demand": 30790,
+  "bid": 600,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "해돋이명소",
+    "requests": 30790,
+    "bid": 600
+   }
+  ]
+ },
+ {
+  "name": "주유소 가격비교 (석유 최고가격 2주 더 동결)",
+  "score": 68.3,
+  "demand": 162070,
+  "bid": 1000,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "근처주유소",
+    "requests": 89600,
+    "bid": 720
+   },
+   {
+    "keyword": "주유소가격비교",
+    "requests": 72160,
+    "bid": 1000
+   },
+   {
+    "keyword": "주유소나라",
+    "requests": 250,
+    "bid": 970
+   },
+   {
+    "keyword": "주유소114",
+    "requests": 30,
+    "bid": 290
+   },
+   {
+    "keyword": "주유소사랑",
+    "requests": 10,
+    "bid": 0
+   },
+   {
+    "keyword": "주유소부동산",
+    "requests": 10,
+    "bid": 0
+   },
+   {
+    "keyword": "주유소세상",
+    "requests": 10,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "주담대 금리·갈아타기",
+  "score": 66.9,
+  "demand": 286660,
+  "bid": 42190,
+  "longtail": 9,
+  "timeliness": 1,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "주택담보대출",
+    "requests": 77300,
+    "bid": 42190
+   },
+   {
+    "keyword": "대출금리계산기",
+    "requests": 37200,
+    "bid": 2470
+   },
+   {
+    "keyword": "주담대금리",
+    "requests": 36700,
+    "bid": 2880
+   },
+   {
+    "keyword": "주택담보대출상품정보",
+    "requests": 36000,
+    "bid": 6430
+   },
+   {
+    "keyword": "주택담보대출금리",
+    "requests": 27160,
+    "bid": 5660
+   },
+   {
+    "keyword": "주택담보대출계산기",
+    "requests": 24710,
+    "bid": 0
+   },
+   {
+    "keyword": "대출금리",
+    "requests": 21630,
+    "bid": 0
+   },
+   {
+    "keyword": "주담대",
+    "requests": 17330,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "주택청약·청약가점",
+  "score": 63.6,
+  "demand": 69280,
+  "bid": 2020,
+  "longtail": 5,
+  "timeliness": 2,
+  "action": 1,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "청약",
+    "requests": 36300,
+    "bid": 1210
+   },
+   {
+    "keyword": "주택청약",
+    "requests": 25510,
+    "bid": 2020
+   },
+   {
+    "keyword": "주택청약신청방법",
+    "requests": 4080,
+    "bid": 1280
+   },
+   {
+    "keyword": "무순위청약",
+    "requests": 1820,
+    "bid": 0
+   },
+   {
+    "keyword": "청약가점계산기",
+    "requests": 1180,
+    "bid": 70
+   },
+   {
+    "keyword": "청약사이트",
+    "requests": 390,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "청년미래적금 (반복)",
+  "score": 58.5,
+  "demand": 216800,
+  "bid": 380,
+  "longtail": 1,
+  "timeliness": 1,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "청년미래적금",
+    "requests": 216800,
+    "bid": 380
+   }
+  ]
+ },
+ {
+  "name": "연차수당 (12/18 블로그 발행)",
+  "score": 56.0,
+  "demand": 158780,
+  "bid": 0,
+  "longtail": 7,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연차계산기",
+    "requests": 46600,
+    "bid": 0
+   },
+   {
+    "keyword": "연차발생기준",
+    "requests": 35200,
+    "bid": 0
+   },
+   {
+    "keyword": "연차수당계산기",
+    "requests": 24000,
+    "bid": 0
+   },
+   {
+    "keyword": "연차계산",
+    "requests": 15650,
+    "bid": 0
+   },
+   {
+    "keyword": "연차개수",
+    "requests": 13370,
+    "bid": 0
+   },
+   {
+    "keyword": "연차",
+    "requests": 12860,
+    "bid": 0
+   },
+   {
+    "keyword": "연차수당",
+    "requests": 11100,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "가상자산 과세 (2029년으로 유예)",
+  "score": 43.3,
+  "demand": 130,
+  "bid": 3650,
+  "longtail": 0,
+  "timeliness": 2,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "가상자산세금",
+    "requests": 120,
+    "bid": 3650
+   },
+   {
+    "keyword": "비트코인세금",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ }
+]
