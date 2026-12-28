@@ -1,0 +1,821 @@
+[
+ {
+  "name": "1월 세금 일정 (원천세 1/11·부가세 1/25)",
+  "score": 88.1,
+  "demand": 222020,
+  "bid": 13640,
+  "longtail": 11,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "부가세계산기",
+    "requests": 87300,
+    "bid": 1990
+   },
+   {
+    "keyword": "원천징수영수증",
+    "requests": 31700,
+    "bid": 800
+   },
+   {
+    "keyword": "종합소득세",
+    "requests": 29910,
+    "bid": 13640
+   },
+   {
+    "keyword": "부가세신고기간",
+    "requests": 22570,
+    "bid": 7270
+   },
+   {
+    "keyword": "근로소득원천징수영수증",
+    "requests": 14750,
+    "bid": 0
+   },
+   {
+    "keyword": "원천징수",
+    "requests": 10070,
+    "bid": 0
+   },
+   {
+    "keyword": "종합소득세신고",
+    "requests": 8570,
+    "bid": 0
+   },
+   {
+    "keyword": "부가세",
+    "requests": 7690,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "연봉 4천·5천 실수령액 (2027 보험료율)",
+  "score": 83.8,
+  "demand": 992440,
+  "bid": 12870,
+  "longtail": 13,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연봉계산기",
+    "requests": 315200,
+    "bid": 210
+   },
+   {
+    "keyword": "국민연금",
+    "requests": 280800,
+    "bid": 4380
+   },
+   {
+    "keyword": "월급계산기",
+    "requests": 100300,
+    "bid": 7570
+   },
+   {
+    "keyword": "4대보험계산기",
+    "requests": 77300,
+    "bid": 720
+   },
+   {
+    "keyword": "연봉실수령액",
+    "requests": 67300,
+    "bid": 160
+   },
+   {
+    "keyword": "4대보험",
+    "requests": 64700,
+    "bid": 2300
+   },
+   {
+    "keyword": "급여계산기",
+    "requests": 58500,
+    "bid": 12870
+   },
+   {
+    "keyword": "연봉5000실수령액",
+    "requests": 8870,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "대형마트 휴무일 (새해 첫 주)",
+  "score": 83.7,
+  "demand": 349790,
+  "bid": 540,
+  "longtail": 3,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "이마트휴무일",
+    "requests": 214180,
+    "bid": 70
+   },
+   {
+    "keyword": "코스트코휴무일",
+    "requests": 124110,
+    "bid": 280
+   },
+   {
+    "keyword": "홈플러스휴무일",
+    "requests": 11230,
+    "bid": 540
+   },
+   {
+    "keyword": "1월1일휴무",
+    "requests": 270,
+    "bid": 420
+   }
+  ]
+ },
+ {
+  "name": "2027 정책자금 접수 (소상공인·중소기업)",
+  "score": 82.8,
+  "demand": 197960,
+  "bid": 10870,
+  "longtail": 8,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "소상공인정책자금",
+    "requests": 100700,
+    "bid": 10870
+   },
+   {
+    "keyword": "소상공인지원금",
+    "requests": 33860,
+    "bid": 2400
+   },
+   {
+    "keyword": "소상공인대출",
+    "requests": 21910,
+    "bid": 8780
+   },
+   {
+    "keyword": "소상공인",
+    "requests": 15560,
+    "bid": 0
+   },
+   {
+    "keyword": "개인사업자정책자금",
+    "requests": 13980,
+    "bid": 0
+   },
+   {
+    "keyword": "소상공인확인서",
+    "requests": 4310,
+    "bid": 0
+   },
+   {
+    "keyword": "소상공인확인서발급",
+    "requests": 4110,
+    "bid": 0
+   },
+   {
+    "keyword": "소상공인경영안정자금",
+    "requests": 3530,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "대장암 초기증상·검사",
+  "score": 82.6,
+  "demand": 177000,
+  "bid": 12890,
+  "longtail": 11,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "대장내시경전음식",
+    "requests": 45800,
+    "bid": 1020
+   },
+   {
+    "keyword": "대장암초기증상",
+    "requests": 41420,
+    "bid": 3230
+   },
+   {
+    "keyword": "대장내시경",
+    "requests": 32240,
+    "bid": 12890
+   },
+   {
+    "keyword": "대장암",
+    "requests": 12960,
+    "bid": 0
+   },
+   {
+    "keyword": "대장암증상",
+    "requests": 12510,
+    "bid": 0
+   },
+   {
+    "keyword": "대장내시경비용",
+    "requests": 11270,
+    "bid": 0
+   },
+   {
+    "keyword": "대장내시경약복용",
+    "requests": 10410,
+    "bid": 0
+   },
+   {
+    "keyword": "대장암4기",
+    "requests": 2960,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "건강검진 12/31 마감 (반복)",
+  "score": 81.9,
+  "demand": 315700,
+  "bid": 12230,
+  "longtail": 6,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "건강검진",
+    "requests": 121500,
+    "bid": 12230
+   },
+   {
+    "keyword": "국가건강검진",
+    "requests": 96500,
+    "bid": 4850
+   },
+   {
+    "keyword": "직장인건강검진",
+    "requests": 35880,
+    "bid": 0
+   },
+   {
+    "keyword": "국가건강검진예약",
+    "requests": 31990,
+    "bid": 0
+   },
+   {
+    "keyword": "건강검진센터",
+    "requests": 16500,
+    "bid": 0
+   },
+   {
+    "keyword": "종합건강검진",
+    "requests": 13330,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "육아휴직급여 계산 (상한 250·200·160만 원)",
+  "score": 78.8,
+  "demand": 131300,
+  "bid": 3630,
+  "longtail": 4,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "육아휴직급여",
+    "requests": 80700,
+    "bid": 1370
+   },
+   {
+    "keyword": "육아휴직기간",
+    "requests": 21280,
+    "bid": 70
+   },
+   {
+    "keyword": "부모급여",
+    "requests": 18060,
+    "bid": 3630
+   },
+   {
+    "keyword": "출산휴가급여",
+    "requests": 10660,
+    "bid": 1360
+   },
+   {
+    "keyword": "육아휴직급여계산기",
+    "requests": 590,
+    "bid": 70
+   },
+   {
+    "keyword": "부모급여신청",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "2027 달력 (반복)",
+  "score": 77.5,
+  "demand": 472000,
+  "bid": 13720,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027년달력",
+    "requests": 472000,
+    "bid": 13720
+   }
+  ]
+ },
+ {
+  "name": "신년운세·사주",
+  "score": 76.1,
+  "demand": 11389030,
+  "bid": 10790,
+  "longtail": 44,
+  "timeliness": 3,
+  "action": 0,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "오늘의운세",
+    "requests": 5236700,
+    "bid": 1240
+   },
+   {
+    "keyword": "운세",
+    "requests": 1948100,
+    "bid": 2090
+   },
+   {
+    "keyword": "띠별운세",
+    "requests": 1330400,
+    "bid": 350
+   },
+   {
+    "keyword": "별자리운세",
+    "requests": 788400,
+    "bid": 320
+   },
+   {
+    "keyword": "오늘운세",
+    "requests": 628600,
+    "bid": 1210
+   },
+   {
+    "keyword": "신년운세",
+    "requests": 596300,
+    "bid": 2610
+   },
+   {
+    "keyword": "사주",
+    "requests": 98100,
+    "bid": 10790
+   },
+   {
+    "keyword": "띠별오늘의운세",
+    "requests": 63230,
+    "bid": 1500
+   }
+  ]
+ },
+ {
+  "name": "최저시급·주휴수당 (12/25 반복)",
+  "score": 72.7,
+  "demand": 336460,
+  "bid": 3160,
+  "longtail": 5,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "시급계산기",
+    "requests": 144400,
+    "bid": 3160
+   },
+   {
+    "keyword": "주휴수당계산기",
+    "requests": 66400,
+    "bid": 680
+   },
+   {
+    "keyword": "주휴수당",
+    "requests": 62210,
+    "bid": 1840
+   },
+   {
+    "keyword": "최저임금",
+    "requests": 56100,
+    "bid": 340
+   },
+   {
+    "keyword": "알바시급계산기",
+    "requests": 7350,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "국가장학금 1/7 마감 (반복)",
+  "score": 72.5,
+  "demand": 15370,
+  "bid": 1150,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "국가장학금신청기간",
+    "requests": 15370,
+    "bid": 1150
+   }
+  ]
+ },
+ {
+  "name": "K패스·모두의카드 환급",
+  "score": 71.8,
+  "demand": 298620,
+  "bid": 3730,
+  "longtail": 13,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "K패스",
+    "requests": 163900,
+    "bid": 2530
+   },
+   {
+    "keyword": "K패스교통카드",
+    "requests": 45430,
+    "bid": 3730
+   },
+   {
+    "keyword": "케이패스",
+    "requests": 29210,
+    "bid": 2020
+   },
+   {
+    "keyword": "기후동행카드",
+    "requests": 24510,
+    "bid": 440
+   },
+   {
+    "keyword": "K패스환급",
+    "requests": 13830,
+    "bid": 510
+   },
+   {
+    "keyword": "K패스등록",
+    "requests": 6600,
+    "bid": 0
+   },
+   {
+    "keyword": "K패스카드",
+    "requests": 4800,
+    "bid": 0
+   },
+   {
+    "keyword": "케이패스환급",
+    "requests": 3090,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "새해 인사말·연하장",
+  "score": 71.6,
+  "demand": 79160,
+  "bid": 21060,
+  "longtail": 6,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "연하장",
+    "requests": 19840,
+    "bid": 21060
+   },
+   {
+    "keyword": "연말인사말",
+    "requests": 19580,
+    "bid": 470
+   },
+   {
+    "keyword": "새해인사말",
+    "requests": 15970,
+    "bid": 1190
+   },
+   {
+    "keyword": "연말인사",
+    "requests": 11070,
+    "bid": 0
+   },
+   {
+    "keyword": "새해인사",
+    "requests": 7330,
+    "bid": 0
+   },
+   {
+    "keyword": "연말인사문구",
+    "requests": 5370,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "새해 다이어트·헬스장",
+  "score": 70.1,
+  "demand": 534450,
+  "bid": 5300,
+  "longtail": 12,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "헬스장",
+    "requests": 241300,
+    "bid": 2980
+   },
+   {
+    "keyword": "비만도계산기",
+    "requests": 84490,
+    "bid": 2630
+   },
+   {
+    "keyword": "단백질쉐이크",
+    "requests": 65500,
+    "bid": 4480
+   },
+   {
+    "keyword": "다이어트식단",
+    "requests": 38100,
+    "bid": 5300
+   },
+   {
+    "keyword": "헬스",
+    "requests": 26470,
+    "bid": 5160
+   },
+   {
+    "keyword": "다이어트보조제",
+    "requests": 15120,
+    "bid": 0
+   },
+   {
+    "keyword": "다이어트음식",
+    "requests": 13980,
+    "bid": 0
+   },
+   {
+    "keyword": "다이어트도시락",
+    "requests": 12970,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "새해 해돋이 명소",
+  "score": 68.3,
+  "demand": 39590,
+  "bid": 530,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "해돋이명소",
+    "requests": 39590,
+    "bid": 530
+   }
+  ]
+ },
+ {
+  "name": "독감·노로바이러스",
+  "score": 67.9,
+  "demand": 503180,
+  "bid": 3360,
+  "longtail": 6,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "독감증상",
+    "requests": 212500,
+    "bid": 1920
+   },
+   {
+    "keyword": "노로바이러스",
+    "requests": 146800,
+    "bid": 340
+   },
+   {
+    "keyword": "독감",
+    "requests": 78000,
+    "bid": 3360
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 40970,
+    "bid": 0
+   },
+   {
+    "keyword": "독감주사",
+    "requests": 15540,
+    "bid": 0
+   },
+   {
+    "keyword": "독감예방접종가격",
+    "requests": 9370,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "금연 결심",
+  "score": 64.5,
+  "demand": 9220,
+  "bid": 2450,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "금연",
+    "requests": 5660,
+    "bid": 2280
+   },
+   {
+    "keyword": "금연클리닉",
+    "requests": 3160,
+    "bid": 2020
+   },
+   {
+    "keyword": "담배끊기",
+    "requests": 180,
+    "bid": 1500
+   },
+   {
+    "keyword": "금연간식",
+    "requests": 170,
+    "bid": 2450
+   },
+   {
+    "keyword": "금연도움",
+    "requests": 35,
+    "bid": 590
+   },
+   {
+    "keyword": "금연보조사탕",
+    "requests": 15,
+    "bid": 1150
+   }
+  ]
+ },
+ {
+  "name": "LPG·부탄 부과금 면제 연장",
+  "score": 60.3,
+  "demand": 34850,
+  "bid": 1580,
+  "longtail": 4,
+  "timeliness": 3,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "LPG가격",
+    "requests": 16210,
+    "bid": 1580
+   },
+   {
+    "keyword": "LPG",
+    "requests": 9790,
+    "bid": 0
+   },
+   {
+    "keyword": "LPG가스통",
+    "requests": 4770,
+    "bid": 0
+   },
+   {
+    "keyword": "LPG가스충전소",
+    "requests": 4080,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "기초연금 2027",
+  "score": 59.9,
+  "demand": 1850,
+  "bid": 540,
+  "longtail": 1,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "2027기초연금",
+    "requests": 1830,
+    "bid": 540
+   },
+   {
+    "keyword": "기초연금",
+    "requests": 10,
+    "bid": 70
+   },
+   {
+    "keyword": "기초연금수급자격",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "새도약기금·서민금융",
+  "score": 57.0,
+  "demand": 124985,
+  "bid": 90,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "서민금융진흥원",
+    "requests": 121400,
+    "bid": 90
+   },
+   {
+    "keyword": "서민금융지원센터",
+    "requests": 3570,
+    "bid": 0
+   },
+   {
+    "keyword": "새도약기금",
+    "requests": 15,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "숙박 예약 일방 취소 2배 배상",
+  "score": 53.4,
+  "demand": 550,
+  "bid": 120,
+  "longtail": 0,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "환불규정",
+    "requests": 540,
+    "bid": 120
+   },
+   {
+    "keyword": "숙박예약취소",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "자동차세 연납 (12/21 반복)",
+  "score": 47.0,
+  "demand": 10,
+  "bid": 70,
+  "longtail": 0,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "자동차세연납",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ }
+]
