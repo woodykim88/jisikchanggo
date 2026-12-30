@@ -1,0 +1,836 @@
+[
+ {
+  "name": "아이돌봄서비스 2027 초등생 지원 확대",
+  "score": 88.5,
+  "demand": 150250,
+  "bid": 6920,
+  "longtail": 9,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "아이돌봄서비스",
+    "requests": 97900,
+    "bid": 3140
+   },
+   {
+    "keyword": "아이돌봄사",
+    "requests": 19530,
+    "bid": 320
+   },
+   {
+    "keyword": "아이돌봄",
+    "requests": 14760,
+    "bid": 4890
+   },
+   {
+    "keyword": "베이비시터",
+    "requests": 7180,
+    "bid": 6920
+   },
+   {
+    "keyword": "아이돌보미",
+    "requests": 5330,
+    "bid": 0
+   },
+   {
+    "keyword": "베이비시터월급",
+    "requests": 1530,
+    "bid": 0
+   },
+   {
+    "keyword": "베이비시터교육",
+    "requests": 1450,
+    "bid": 0
+   },
+   {
+    "keyword": "시간제베이비시터",
+    "requests": 1250,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "대출이자·상환방식별 월 납입액",
+  "score": 82.9,
+  "demand": 960010,
+  "bid": 11790,
+  "longtail": 19,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "대출계산기",
+    "requests": 271600,
+    "bid": 3040
+   },
+   {
+    "keyword": "대출이자계산기",
+    "requests": 242500,
+    "bid": 2650
+   },
+   {
+    "keyword": "이자계산기",
+    "requests": 168000,
+    "bid": 2010
+   },
+   {
+    "keyword": "금리계산기",
+    "requests": 42620,
+    "bid": 3560
+   },
+   {
+    "keyword": "대출금리계산기",
+    "requests": 35410,
+    "bid": 2490
+   },
+   {
+    "keyword": "신용대출",
+    "requests": 26930,
+    "bid": 7360
+   },
+   {
+    "keyword": "주택담보대출금리",
+    "requests": 25410,
+    "bid": 6630
+   },
+   {
+    "keyword": "비상금대출",
+    "requests": 25350,
+    "bid": 6440
+   }
+  ]
+ },
+ {
+  "name": "새해 다이어리·가계부",
+  "score": 82.6,
+  "demand": 377820,
+  "bid": 17820,
+  "longtail": 25,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "다이어리",
+    "requests": 131500,
+    "bid": 17820
+   },
+   {
+    "keyword": "가계부",
+    "requests": 31200,
+    "bid": 1330
+   },
+   {
+    "keyword": "스타벅스다이어리",
+    "requests": 27220,
+    "bid": 1450
+   },
+   {
+    "keyword": "양지사다이어리",
+    "requests": 22160,
+    "bid": 1600
+   },
+   {
+    "keyword": "스터디플래너",
+    "requests": 18730,
+    "bid": 8310
+   },
+   {
+    "keyword": "몰스킨다이어리",
+    "requests": 15930,
+    "bid": 1210
+   },
+   {
+    "keyword": "3년다이어리",
+    "requests": 11640,
+    "bid": 0
+   },
+   {
+    "keyword": "6공다이어리",
+    "requests": 11090,
+    "bid": 5360
+   }
+  ]
+ },
+ {
+  "name": "연말정산 간소화 1/15 (반복)",
+  "score": 81.3,
+  "demand": 420800,
+  "bid": 9120,
+  "longtail": 18,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "연말정산",
+    "requests": 214000,
+    "bid": 9120
+   },
+   {
+    "keyword": "연말정산기간",
+    "requests": 89900,
+    "bid": 1430
+   },
+   {
+    "keyword": "연말정산소득공제",
+    "requests": 21620,
+    "bid": 7400
+   },
+   {
+    "keyword": "연말정산환급금조회",
+    "requests": 21100,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화",
+    "requests": 19630,
+    "bid": 880
+   },
+   {
+    "keyword": "연말정산계산기",
+    "requests": 14910,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화서비스",
+    "requests": 13590,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산환급금",
+    "requests": 4290,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "설 기차표 예매 (일정 미발표)",
+  "score": 81.3,
+  "demand": 1738620,
+  "bid": 760,
+  "longtail": 25,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "코레일",
+    "requests": 633200,
+    "bid": 750
+   },
+   {
+    "keyword": "KTX",
+    "requests": 408900,
+    "bid": 650
+   },
+   {
+    "keyword": "KTX예매",
+    "requests": 337000,
+    "bid": 480
+   },
+   {
+    "keyword": "코레일예매",
+    "requests": 131500,
+    "bid": 160
+   },
+   {
+    "keyword": "기차예매",
+    "requests": 60100,
+    "bid": 150
+   },
+   {
+    "keyword": "기차표",
+    "requests": 37590,
+    "bid": 0
+   },
+   {
+    "keyword": "서울역KTX",
+    "requests": 24980,
+    "bid": 0
+   },
+   {
+    "keyword": "KTX기차표예매",
+    "requests": 18570,
+    "bid": 330
+   }
+  ]
+ },
+ {
+  "name": "2027 달력·공휴일 (반복)",
+  "score": 77.1,
+  "demand": 525990,
+  "bid": 13580,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027년달력",
+    "requests": 508600,
+    "bid": 13580
+   },
+   {
+    "keyword": "2027년공휴일",
+    "requests": 17390,
+    "bid": 200
+   }
+  ]
+ },
+ {
+  "name": "청년미래적금 2027 개편 (기여금 15·25%)",
+  "score": 75.9,
+  "demand": 305400,
+  "bid": 850,
+  "longtail": 4,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "청년미래적금",
+    "requests": 244300,
+    "bid": 380
+   },
+   {
+    "keyword": "청년도약계좌",
+    "requests": 39100,
+    "bid": 760
+   },
+   {
+    "keyword": "청년미래적금신청기간",
+    "requests": 16790,
+    "bid": 850
+   },
+   {
+    "keyword": "청년미래적금신청",
+    "requests": 5210,
+    "bid": 730
+   }
+  ]
+ },
+ {
+  "name": "소상공인 정책자금 (12/28 반복)",
+  "score": 75.8,
+  "demand": 192600,
+  "bid": 10760,
+  "longtail": 5,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "소상공인정책자금",
+    "requests": 110800,
+    "bid": 10760
+   },
+   {
+    "keyword": "소상공인지원금",
+    "requests": 35240,
+    "bid": 2380
+   },
+   {
+    "keyword": "소상공인대출",
+    "requests": 23310,
+    "bid": 0
+   },
+   {
+    "keyword": "소상공인",
+    "requests": 16670,
+    "bid": 0
+   },
+   {
+    "keyword": "소상공인폐업지원금",
+    "requests": 6580,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "아기침대 오토스윙 리콜 권고",
+  "score": 75.4,
+  "demand": 71300,
+  "bid": 1670,
+  "longtail": 5,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "아기침대",
+    "requests": 41590,
+    "bid": 1670
+   },
+   {
+    "keyword": "아기침대가드",
+    "requests": 13750,
+    "bid": 0
+   },
+   {
+    "keyword": "아기침대대여",
+    "requests": 6440,
+    "bid": 0
+   },
+   {
+    "keyword": "아기침대패드",
+    "requests": 4940,
+    "bid": 0
+   },
+   {
+    "keyword": "원목아기침대",
+    "requests": 4580,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "실업급여 (2027 하한액)",
+  "score": 75.1,
+  "demand": 514320,
+  "bid": 5580,
+  "longtail": 21,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "실업급여조건",
+    "requests": 129700,
+    "bid": 290
+   },
+   {
+    "keyword": "실업급여계산기",
+    "requests": 105900,
+    "bid": 830
+   },
+   {
+    "keyword": "실업급여",
+    "requests": 102800,
+    "bid": 400
+   },
+   {
+    "keyword": "실업급여신청",
+    "requests": 79500,
+    "bid": 5580
+   },
+   {
+    "keyword": "실업급여신청방법",
+    "requests": 43800,
+    "bid": 0
+   },
+   {
+    "keyword": "고용보험실업급여",
+    "requests": 20870,
+    "bid": 0
+   },
+   {
+    "keyword": "실업급여신청기간",
+    "requests": 6720,
+    "bid": 80
+   },
+   {
+    "keyword": "정년퇴직실업급여",
+    "requests": 4000,
+    "bid": 90
+   }
+  ]
+ },
+ {
+  "name": "한우·소고기 가격",
+  "score": 73.9,
+  "demand": 300710,
+  "bid": 7100,
+  "longtail": 25,
+  "timeliness": 3,
+  "action": 1,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "소고기",
+    "requests": 71770,
+    "bid": 2830
+   },
+   {
+    "keyword": "한우",
+    "requests": 55670,
+    "bid": 3350
+   },
+   {
+    "keyword": "스테이크",
+    "requests": 50550,
+    "bid": 1010
+   },
+   {
+    "keyword": "스테이크굽기",
+    "requests": 23690,
+    "bid": 580
+   },
+   {
+    "keyword": "한우선물세트",
+    "requests": 19610,
+    "bid": 7100
+   },
+   {
+    "keyword": "소고기부위",
+    "requests": 10560,
+    "bid": 640
+   },
+   {
+    "keyword": "스테이크고기",
+    "requests": 6130,
+    "bid": 0
+   },
+   {
+    "keyword": "소고기선물세트",
+    "requests": 5740,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "자동차세 1월 연납 기간",
+  "score": 72.7,
+  "demand": 185270,
+  "bid": 590,
+  "longtail": 2,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "자동차세",
+    "requests": 152600,
+    "bid": 590
+   },
+   {
+    "keyword": "자동차세계산기",
+    "requests": 32660,
+    "bid": 70
+   },
+   {
+    "keyword": "자동차세연납",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "화장품 가짜 할인율 6곳 제재",
+  "score": 71.8,
+  "demand": 16520,
+  "bid": 1860,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "올리브영추천템",
+    "requests": 15250,
+    "bid": 1260
+   },
+   {
+    "keyword": "명품화장품",
+    "requests": 1190,
+    "bid": 1350
+   },
+   {
+    "keyword": "화장품할인",
+    "requests": 80,
+    "bid": 1860
+   }
+  ]
+ },
+ {
+  "name": "숙취·연말 음주",
+  "score": 70.8,
+  "demand": 90240,
+  "bid": 2480,
+  "longtail": 14,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "숙취해소제",
+    "requests": 25280,
+    "bid": 2480
+   },
+   {
+    "keyword": "히말라야숙취해소제",
+    "requests": 9550,
+    "bid": 580
+   },
+   {
+    "keyword": "간수치낮추는법",
+    "requests": 8700,
+    "bid": 1150
+   },
+   {
+    "keyword": "숙취해소법",
+    "requests": 8690,
+    "bid": 1560
+   },
+   {
+    "keyword": "약국숙취해소제",
+    "requests": 7660,
+    "bid": 1970
+   },
+   {
+    "keyword": "숙취두통",
+    "requests": 6380,
+    "bid": 0
+   },
+   {
+    "keyword": "숙취",
+    "requests": 6010,
+    "bid": 0
+   },
+   {
+    "keyword": "편의점숙취해소제",
+    "requests": 4900,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "대상포진 증상·예방접종",
+  "score": 70.4,
+  "demand": 214040,
+  "bid": 76880,
+  "longtail": 4,
+  "timeliness": 1,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "대상포진",
+    "requests": 104600,
+    "bid": 76880
+   },
+   {
+    "keyword": "대상포진증상",
+    "requests": 73040,
+    "bid": 2690
+   },
+   {
+    "keyword": "대상포진예방접종",
+    "requests": 19110,
+    "bid": 0
+   },
+   {
+    "keyword": "대상포진예방접종가격",
+    "requests": 17290,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "새해 인사말·연하장",
+  "score": 70.2,
+  "demand": 111140,
+  "bid": 20850,
+  "longtail": 6,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "새해인사말",
+    "requests": 28690,
+    "bid": 1180
+   },
+   {
+    "keyword": "연말인사말",
+    "requests": 26220,
+    "bid": 470
+   },
+   {
+    "keyword": "연하장",
+    "requests": 23160,
+    "bid": 20850
+   },
+   {
+    "keyword": "연말인사",
+    "requests": 14220,
+    "bid": 720
+   },
+   {
+    "keyword": "새해인사",
+    "requests": 12200,
+    "bid": 0
+   },
+   {
+    "keyword": "연말인사문구",
+    "requests": 6650,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "홈플러스 영업 중단 우려·상품권",
+  "score": 69.4,
+  "demand": 416220,
+  "bid": 690,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "홈플러스",
+    "requests": 414500,
+    "bid": 560
+   },
+   {
+    "keyword": "홈플러스상품권",
+    "requests": 1710,
+    "bid": 690
+   },
+   {
+    "keyword": "홈플러스폐점",
+    "requests": 10,
+    "bid": 70
+   }
+  ]
+ },
+ {
+  "name": "월세 세액공제",
+  "score": 69.3,
+  "demand": 27460,
+  "bid": 2570,
+  "longtail": 1,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "월세세액공제",
+    "requests": 27460,
+    "bid": 2570
+   }
+  ]
+ },
+ {
+  "name": "노로바이러스·독감",
+  "score": 67.3,
+  "demand": 446170,
+  "bid": 3320,
+  "longtail": 5,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "A형독감",
+    "requests": 164200,
+    "bid": 950
+   },
+   {
+    "keyword": "노로바이러스",
+    "requests": 158200,
+    "bid": 340
+   },
+   {
+    "keyword": "독감",
+    "requests": 77000,
+    "bid": 3320
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 37860,
+    "bid": 0
+   },
+   {
+    "keyword": "독감예방접종가격",
+    "requests": 8910,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "이석증 어지럼증",
+  "score": 66.7,
+  "demand": 121590,
+  "bid": 19950,
+  "longtail": 3,
+  "timeliness": 1,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "이석증",
+    "requests": 73700,
+    "bid": 19950
+   },
+   {
+    "keyword": "이석증증상",
+    "requests": 31260,
+    "bid": 0
+   },
+   {
+    "keyword": "이석증원인",
+    "requests": 16630,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "해돋이 시간",
+  "score": 63.7,
+  "demand": 9400,
+  "bid": 220,
+  "longtail": 3,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "해돋이시간",
+    "requests": 5270,
+    "bid": 220
+   },
+   {
+    "keyword": "동해일출시간",
+    "requests": 2970,
+    "bid": 0
+   },
+   {
+    "keyword": "동해일출",
+    "requests": 1160,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "건강보험료 조회",
+  "score": 62.3,
+  "demand": 53910,
+  "bid": 17790,
+  "longtail": 3,
+  "timeliness": 1,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "건강보험료",
+    "requests": 31850,
+    "bid": 12380
+   },
+   {
+    "keyword": "건강보험료조회",
+    "requests": 15710,
+    "bid": 15170
+   },
+   {
+    "keyword": "건강보험료계산",
+    "requests": 6350,
+    "bid": 17790
+   }
+  ]
+ }
+]
