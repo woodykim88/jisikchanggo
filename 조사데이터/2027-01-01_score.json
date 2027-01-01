@@ -1,0 +1,983 @@
+[
+ {
+  "name": "2027 기사·기능사 시험일정",
+  "score": 99.9,
+  "demand": 901300,
+  "bid": 12250,
+  "longtail": 51,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "큐넷",
+    "requests": 568300,
+    "bid": 70
+   },
+   {
+    "keyword": "전기기능사",
+    "requests": 31600,
+    "bid": 4900
+   },
+   {
+    "keyword": "전기기사",
+    "requests": 29500,
+    "bid": 9020
+   },
+   {
+    "keyword": "정보처리기사",
+    "requests": 27300,
+    "bid": 12250
+   },
+   {
+    "keyword": "산업안전기사응시자격",
+    "requests": 21680,
+    "bid": 8920
+   },
+   {
+    "keyword": "산업안전산업기사",
+    "requests": 17440,
+    "bid": 9510
+   },
+   {
+    "keyword": "건설안전기사",
+    "requests": 13900,
+    "bid": 7200
+   },
+   {
+    "keyword": "기사시험일정",
+    "requests": 13190,
+    "bid": 2790
+   }
+  ]
+ },
+ {
+  "name": "한국사능력검정 일정",
+  "score": 91.0,
+  "demand": 425140,
+  "bid": 16840,
+  "longtail": 26,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "한국사능력검정",
+    "requests": 150700,
+    "bid": 2820
+   },
+   {
+    "keyword": "한능검",
+    "requests": 120800,
+    "bid": 4430
+   },
+   {
+    "keyword": "한능검시험일정",
+    "requests": 40250,
+    "bid": 940
+   },
+   {
+    "keyword": "한국사시험일정",
+    "requests": 34390,
+    "bid": 2580
+   },
+   {
+    "keyword": "한국사능력시험",
+    "requests": 13940,
+    "bid": 1810
+   },
+   {
+    "keyword": "한국사능력검정시험일정",
+    "requests": 12280,
+    "bid": 920
+   },
+   {
+    "keyword": "한국사시험",
+    "requests": 7100,
+    "bid": 16840
+   },
+   {
+    "keyword": "한국사능력시험일정",
+    "requests": 5910,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "토익 시험일정·접수",
+  "score": 87.5,
+  "demand": 625900,
+  "bid": 30570,
+  "longtail": 32,
+  "timeliness": 2,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "토익",
+    "requests": 264100,
+    "bid": 8260
+   },
+   {
+    "keyword": "해커스토익",
+    "requests": 64200,
+    "bid": 2650
+   },
+   {
+    "keyword": "토익시험일정",
+    "requests": 50650,
+    "bid": 3530
+   },
+   {
+    "keyword": "토익접수",
+    "requests": 34350,
+    "bid": 17330
+   },
+   {
+    "keyword": "토익시험",
+    "requests": 23260,
+    "bid": 4090
+   },
+   {
+    "keyword": "토익일정",
+    "requests": 20640,
+    "bid": 13530
+   },
+   {
+    "keyword": "토익시험시간",
+    "requests": 19530,
+    "bid": 6740
+   },
+   {
+    "keyword": "토익성적확인",
+    "requests": 18900,
+    "bid": 30570
+   }
+  ]
+ },
+ {
+  "name": "주휴수당·시급 계산 (2027 시급 적용)",
+  "score": 85.6,
+  "demand": 391350,
+  "bid": 3100,
+  "longtail": 8,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "시급계산기",
+    "requests": 147400,
+    "bid": 3100
+   },
+   {
+    "keyword": "주휴수당계산기",
+    "requests": 66700,
+    "bid": 680
+   },
+   {
+    "keyword": "주휴수당",
+    "requests": 62680,
+    "bid": 1800
+   },
+   {
+    "keyword": "최저임금",
+    "requests": 59500,
+    "bid": 340
+   },
+   {
+    "keyword": "주휴수당조건",
+    "requests": 34410,
+    "bid": 0
+   },
+   {
+    "keyword": "주휴수당계산법",
+    "requests": 7560,
+    "bid": 0
+   },
+   {
+    "keyword": "알바시급계산기",
+    "requests": 7410,
+    "bid": 0
+   },
+   {
+    "keyword": "알바비계산기",
+    "requests": 5690,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "이사비용·손없는날",
+  "score": 83.9,
+  "demand": 184730,
+  "bid": 21500,
+  "longtail": 28,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "손없는날",
+    "requests": 84000,
+    "bid": 3840
+   },
+   {
+    "keyword": "보관이사",
+    "requests": 9630,
+    "bid": 19300
+   },
+   {
+    "keyword": "이사견적",
+    "requests": 8280,
+    "bid": 19480
+   },
+   {
+    "keyword": "이사업체",
+    "requests": 8190,
+    "bid": 21370
+   },
+   {
+    "keyword": "반포장이사",
+    "requests": 7230,
+    "bid": 12390
+   },
+   {
+    "keyword": "포장이사비용",
+    "requests": 6630,
+    "bid": 20840
+   },
+   {
+    "keyword": "이사선물",
+    "requests": 6110,
+    "bid": 0
+   },
+   {
+    "keyword": "포장이사견적비교",
+    "requests": 5920,
+    "bid": 17730
+   }
+  ]
+ },
+ {
+  "name": "월세 세액공제 2027 한도 1,400만 원",
+  "score": 80.2,
+  "demand": 36150,
+  "bid": 2550,
+  "longtail": 3,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "월세세액공제",
+    "requests": 28410,
+    "bid": 2550
+   },
+   {
+    "keyword": "월세세액공제조건",
+    "requests": 5240,
+    "bid": 1970
+   },
+   {
+    "keyword": "월세소득공제",
+    "requests": 2500,
+    "bid": 1430
+   }
+  ]
+ },
+ {
+  "name": "새해 다이어트·헬스장",
+  "score": 80.1,
+  "demand": 585860,
+  "bid": 22170,
+  "longtail": 14,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "헬스장",
+    "requests": 244200,
+    "bid": 2920
+   },
+   {
+    "keyword": "비만도계산기",
+    "requests": 83570,
+    "bid": 2580
+   },
+   {
+    "keyword": "근처헬스장",
+    "requests": 55690,
+    "bid": 4120
+   },
+   {
+    "keyword": "실내자전거",
+    "requests": 46710,
+    "bid": 2220
+   },
+   {
+    "keyword": "다이어트식단",
+    "requests": 38220,
+    "bid": 5190
+   },
+   {
+    "keyword": "다이어트",
+    "requests": 31730,
+    "bid": 22170
+   },
+   {
+    "keyword": "다이어트보조제",
+    "requests": 14660,
+    "bid": 0
+   },
+   {
+    "keyword": "다이어트음식",
+    "requests": 13550,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "연봉·월급 실수령액 (12/28 반복)",
+  "score": 79.3,
+  "demand": 757790,
+  "bid": 7420,
+  "longtail": 10,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "연봉계산기",
+    "requests": 330000,
+    "bid": 210
+   },
+   {
+    "keyword": "월급계산기",
+    "requests": 104100,
+    "bid": 7420
+   },
+   {
+    "keyword": "실수령액계산기",
+    "requests": 87700,
+    "bid": 4620
+   },
+   {
+    "keyword": "4대보험계산기",
+    "requests": 79900,
+    "bid": 720
+   },
+   {
+    "keyword": "연봉실수령액",
+    "requests": 70900,
+    "bid": 160
+   },
+   {
+    "keyword": "4대보험",
+    "requests": 67100,
+    "bid": 2260
+   },
+   {
+    "keyword": "4대보험요율",
+    "requests": 8330,
+    "bid": 0
+   },
+   {
+    "keyword": "일용직4대보험",
+    "requests": 4730,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "내일배움카드",
+  "score": 78.6,
+  "demand": 300940,
+  "bid": 34280,
+  "longtail": 11,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "내일배움카드",
+    "requests": 138600,
+    "bid": 34280
+   },
+   {
+    "keyword": "내일배움카드신청",
+    "requests": 50300,
+    "bid": 29420
+   },
+   {
+    "keyword": "국민내일배움카드",
+    "requests": 42100,
+    "bid": 30290
+   },
+   {
+    "keyword": "내일배움카드교육",
+    "requests": 21640,
+    "bid": 19850
+   },
+   {
+    "keyword": "국민내일배움카드신청",
+    "requests": 13820,
+    "bid": 0
+   },
+   {
+    "keyword": "내일배움카드자격",
+    "requests": 11680,
+    "bid": 0
+   },
+   {
+    "keyword": "내일배움카드사용법",
+    "requests": 8270,
+    "bid": 0
+   },
+   {
+    "keyword": "내일배움카드신청방법",
+    "requests": 4330,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "컴활 시험일정",
+  "score": 78.5,
+  "demand": 259910,
+  "bid": 21100,
+  "longtail": 33,
+  "timeliness": 1,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "컴활시험일정",
+    "requests": 46330,
+    "bid": 4240
+   },
+   {
+    "keyword": "컴활",
+    "requests": 32760,
+    "bid": 20500
+   },
+   {
+    "keyword": "컴퓨터활용능력",
+    "requests": 28700,
+    "bid": 17750
+   },
+   {
+    "keyword": "컴퓨터활용능력2급",
+    "requests": 23810,
+    "bid": 13520
+   },
+   {
+    "keyword": "컴활1급필기",
+    "requests": 16900,
+    "bid": 17070
+   },
+   {
+    "keyword": "컴활2급",
+    "requests": 15960,
+    "bid": 14810
+   },
+   {
+    "keyword": "컴활1급",
+    "requests": 12770,
+    "bid": 21100
+   },
+   {
+    "keyword": "컴활2급시험일정",
+    "requests": 9880,
+    "bid": 2440
+   }
+  ]
+ },
+ {
+  "name": "국가장학금 1차 마감 (반복)",
+  "score": 78.0,
+  "demand": 252230,
+  "bid": 1130,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "국가장학금",
+    "requests": 238700,
+    "bid": 70
+   },
+   {
+    "keyword": "국가장학금신청기간",
+    "requests": 13530,
+    "bid": 1130
+   }
+  ]
+ },
+ {
+  "name": "연말정산 간소화 1/15 (반복)",
+  "score": 77.7,
+  "demand": 434710,
+  "bid": 9030,
+  "longtail": 7,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "연말정산",
+    "requests": 232200,
+    "bid": 9030
+   },
+   {
+    "keyword": "연말정산기간",
+    "requests": 102000,
+    "bid": 1420
+   },
+   {
+    "keyword": "연말정산환급금조회",
+    "requests": 23750,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산소득공제",
+    "requests": 23300,
+    "bid": 7320
+   },
+   {
+    "keyword": "연말정산간소화",
+    "requests": 21460,
+    "bid": 880
+   },
+   {
+    "keyword": "연말정산계산기",
+    "requests": 16390,
+    "bid": 0
+   },
+   {
+    "keyword": "연말정산간소화서비스",
+    "requests": 15610,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "아동기본수당·아동수당 개편",
+  "score": 77.6,
+  "demand": 69010,
+  "bid": 3560,
+  "longtail": 4,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "아동수당",
+    "requests": 35460,
+    "bid": 1050
+   },
+   {
+    "keyword": "부모급여",
+    "requests": 17910,
+    "bid": 3560
+   },
+   {
+    "keyword": "2027아동수당",
+    "requests": 9730,
+    "bid": 130
+   },
+   {
+    "keyword": "아동기본수당",
+    "requests": 5910,
+    "bid": 300
+   }
+  ]
+ },
+ {
+  "name": "2027 달력 (반복)",
+  "score": 76.7,
+  "demand": 517200,
+  "bid": 13450,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "2027년달력",
+    "requests": 517200,
+    "bid": 13450
+   }
+  ]
+ },
+ {
+  "name": "부가세 확정신고 (반복)",
+  "score": 76.0,
+  "demand": 133560,
+  "bid": 21430,
+  "longtail": 4,
+  "timeliness": 2,
+  "action": 3,
+  "format": "calendar",
+  "top_keywords": [
+   {
+    "keyword": "부가세계산기",
+    "requests": 91300,
+    "bid": 1950
+   },
+   {
+    "keyword": "부가세신고기간",
+    "requests": 28710,
+    "bid": 7120
+   },
+   {
+    "keyword": "부가세",
+    "requests": 8010,
+    "bid": 0
+   },
+   {
+    "keyword": "부가세신고",
+    "requests": 5540,
+    "bid": 21430
+   }
+  ]
+ },
+ {
+  "name": "혼인지원금 100만 원",
+  "score": 75.5,
+  "demand": 21020,
+  "bid": 8340,
+  "longtail": 4,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "혼인신고",
+    "requests": 8930,
+    "bid": 4260
+   },
+   {
+    "keyword": "혼인지원금",
+    "requests": 5960,
+    "bid": 8340
+   },
+   {
+    "keyword": "결혼지원금",
+    "requests": 3650,
+    "bid": 7470
+   },
+   {
+    "keyword": "혼인신고서류",
+    "requests": 2150,
+    "bid": 2440
+   },
+   {
+    "keyword": "베트남혼인신고",
+    "requests": 330,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "K패스·교통비 환급",
+  "score": 73.0,
+  "demand": 290510,
+  "bid": 3650,
+  "longtail": 11,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "K패스",
+    "requests": 161500,
+    "bid": 2480
+   },
+   {
+    "keyword": "K패스교통카드",
+    "requests": 45010,
+    "bid": 3650
+   },
+   {
+    "keyword": "케이패스",
+    "requests": 27980,
+    "bid": 1980
+   },
+   {
+    "keyword": "기후동행카드",
+    "requests": 23860,
+    "bid": 440
+   },
+   {
+    "keyword": "K패스환급",
+    "requests": 13270,
+    "bid": 510
+   },
+   {
+    "keyword": "K패스등록",
+    "requests": 6260,
+    "bid": 0
+   },
+   {
+    "keyword": "K패스카드",
+    "requests": 4730,
+    "bid": 0
+   },
+   {
+    "keyword": "케이패스환급",
+    "requests": 2950,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "퇴직금 계산",
+  "score": 71.6,
+  "demand": 385660,
+  "bid": 2090,
+  "longtail": 8,
+  "timeliness": 1,
+  "action": 3,
+  "format": "calculator",
+  "top_keywords": [
+   {
+    "keyword": "퇴직금계산기",
+    "requests": 274100,
+    "bid": 1030
+   },
+   {
+    "keyword": "퇴직금지급기준",
+    "requests": 33910,
+    "bid": 2090
+   },
+   {
+    "keyword": "퇴직금계산",
+    "requests": 30600,
+    "bid": 1840
+   },
+   {
+    "keyword": "퇴직금",
+    "requests": 19420,
+    "bid": 0
+   },
+   {
+    "keyword": "퇴직금세금",
+    "requests": 9780,
+    "bid": 0
+   },
+   {
+    "keyword": "퇴직금중간정산",
+    "requests": 9360,
+    "bid": 0
+   },
+   {
+    "keyword": "퇴직금계산방법",
+    "requests": 5610,
+    "bid": 0
+   },
+   {
+    "keyword": "일용직퇴직금",
+    "requests": 2880,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "독감 증상",
+  "score": 71.0,
+  "demand": 464800,
+  "bid": 3290,
+  "longtail": 4,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "독감증상",
+    "requests": 202200,
+    "bid": 1890
+   },
+   {
+    "keyword": "A형독감",
+    "requests": 156900,
+    "bid": 950
+   },
+   {
+    "keyword": "독감",
+    "requests": 72500,
+    "bid": 3290
+   },
+   {
+    "keyword": "독감예방접종",
+    "requests": 33200,
+    "bid": 0
+   }
+  ]
+ },
+ {
+  "name": "난방텐트·난방비",
+  "score": 68.3,
+  "demand": 55650,
+  "bid": 3820,
+  "longtail": 7,
+  "timeliness": 2,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "난방텐트",
+    "requests": 32730,
+    "bid": 1140
+   },
+   {
+    "keyword": "전기요금",
+    "requests": 11670,
+    "bid": 790
+   },
+   {
+    "keyword": "침대난방텐트",
+    "requests": 2500,
+    "bid": 0
+   },
+   {
+    "keyword": "사각난방텐트",
+    "requests": 2250,
+    "bid": 0
+   },
+   {
+    "keyword": "아기난방텐트",
+    "requests": 1940,
+    "bid": 0
+   },
+   {
+    "keyword": "원터치난방텐트",
+    "requests": 1850,
+    "bid": 0
+   },
+   {
+    "keyword": "난방비",
+    "requests": 1720,
+    "bid": 1970
+   },
+   {
+    "keyword": "전기요금할인",
+    "requests": 820,
+    "bid": 3820
+   }
+  ]
+ },
+ {
+  "name": "주택연금 실거주 요건 완화",
+  "score": 67.9,
+  "demand": 35390,
+  "bid": 4730,
+  "longtail": 1,
+  "timeliness": 3,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "주택연금",
+    "requests": 35390,
+    "bid": 4730
+   }
+  ]
+ },
+ {
+  "name": "설 선물·명절 준비",
+  "score": 66.7,
+  "demand": 233490,
+  "bid": 3780,
+  "longtail": 8,
+  "timeliness": 2,
+  "action": 2,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "설날",
+    "requests": 120800,
+    "bid": 530
+   },
+   {
+    "keyword": "한우",
+    "requests": 57690,
+    "bid": 3320
+   },
+   {
+    "keyword": "한우선물세트",
+    "requests": 19950,
+    "bid": 0
+   },
+   {
+    "keyword": "선물세트",
+    "requests": 10260,
+    "bid": 0
+   },
+   {
+    "keyword": "과자선물세트",
+    "requests": 8530,
+    "bid": 0
+   },
+   {
+    "keyword": "과일선물세트",
+    "requests": 8500,
+    "bid": 0
+   },
+   {
+    "keyword": "소고기선물세트",
+    "requests": 5950,
+    "bid": 0
+   },
+   {
+    "keyword": "설날선물세트",
+    "requests": 1810,
+    "bid": 3780
+   }
+  ]
+ },
+ {
+  "name": "금연 결심 (12/28 반복)",
+  "score": 65.3,
+  "demand": 9685,
+  "bid": 2400,
+  "longtail": 2,
+  "timeliness": 3,
+  "action": 3,
+  "format": "",
+  "top_keywords": [
+   {
+    "keyword": "금연",
+    "requests": 6040,
+    "bid": 2230
+   },
+   {
+    "keyword": "금연클리닉",
+    "requests": 3220,
+    "bid": 1980
+   },
+   {
+    "keyword": "담배끊기",
+    "requests": 180,
+    "bid": 1470
+   },
+   {
+    "keyword": "금연간식",
+    "requests": 180,
+    "bid": 2400
+   },
+   {
+    "keyword": "금연도움",
+    "requests": 40,
+    "bid": 590
+   },
+   {
+    "keyword": "금연보조사탕",
+    "requests": 25,
+    "bid": 1120
+   }
+  ]
+ }
+]
